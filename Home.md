@@ -35,8 +35,8 @@ This material should provide a first-steps support on how to operate with long r
 * Genome assembly
   * [[ Introduction | IntroGenome ]]
   * [[ Assembly | GenomeAsm]]
-  * [[ Visualisation | GenomeViz]]
-  * [[ Polishing | GenomePolish]]
+  * [[ Visualisation | GenomeViz]]
+  * [[ Polishing | GenomePolish]]
   * [[ Checkpoint | Checkpoint3 ]]
 
 * Transcriptome "assembly"
