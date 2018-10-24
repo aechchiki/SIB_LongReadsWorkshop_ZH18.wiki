@@ -1,6 +1,6 @@
 # Read extraction
 
-## PacBio RSII format: HDF
+## PacBio RSII format: HDF
 
 ### How raw data is generated
 
