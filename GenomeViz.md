@@ -39,7 +39,7 @@ bedtools genomecov -ibam <asm.miniasm.remap.bam> -bga -g  <asm.miniasm.fasta> > 
 
 # Next
 
-- [[Genome Polishing | GenomePolishing]]
+- [[Genome Polishing | GenomePolish]]
 
 
 # Back
