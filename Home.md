@@ -41,7 +41,7 @@ This material should provide a first-steps support on how to operate with long r
 
 * Transcriptome "assembly"
   * [[ Introduction | IntroTranscriptome ]]
-  * [[ "Assembly" | TranscriptomeAsm]]
+  * [[ "Assembly" | TranscriptomeAsm]]
   * [[ Checkpoint | Checkpoint4 ]]
 
 * Genome assembly assessment
