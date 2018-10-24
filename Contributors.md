@@ -9,7 +9,7 @@
 
 # Next
 
-- [[ Practical Information | Practical Information ]]
+- [[ Practical Information | About ]]
 
 # Back
 
