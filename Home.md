@@ -44,8 +44,7 @@ This material should provide a first-steps support on how to operate with long r
   * Transcriptome "assembly"
     * [[ PacBio: IsoSeq pipeline | TranscriptomeAsmPB]]
     * [[ MinION: full-reads | TranscriptomeAsmONT]]
-  * [[ "Assembly" | TranscriptomeAsm]]
-  * [[ Checkpoint | Checkpoint4 ]]
+  * [[Checkpoint|Checkpoint4]]
 
 * Genome assembly assessment
   * [[ Introduction | GenomeIntro ]]
