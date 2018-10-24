@@ -48,17 +48,15 @@ This material should provide a first-steps support on how to operate with long r
 
 * Genome assembly assessment
   * [[ Introduction | GenomeIntro ]]
-  * [[ Quality metrics | GenomeMetrics ]]
   * [[ Reference-based methods | GenomeRefBased ]]
+  * [[ Quality metrics | GenomeMetrics ]]
   * [[ Contamination | GenomeContamination ]]
-  * [[ Post-assembly steps | GenomePost ]]
   * [[ Checkpoint | Checkpoint5 ]]
 
 * Transcriptome assembly assessment
   * [[ Introduction | TranscriptomeIntro ]]
   * [[ Quality Metrics | TranscriptomeMetrics ]]
   * [[ Reference-based methods | TranscriptomeRefBased ]]
-  * [[ Post-assembly steps | TranscriptomePost ]]
   * [[ Checkpoint | Checkpoint6 ]]
 
 * [[Acknowledgements | Acknowledgements]]
