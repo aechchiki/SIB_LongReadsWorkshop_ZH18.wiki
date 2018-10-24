@@ -1,8 +1,8 @@
 # Read extraction
 
-## PacBio Sequel format: BAM
+## PacBio Sequel format: BAM
 
-The new standard for PacBio is using a "classical" BAM format (alignment file) to store the sequences. However, this BAM has a very particular and specific PacBio header, which of course you can look up on [dedicated website](https://pacbiofileformats.readthedocs.io/en/3.0/BAM.html).
+The new standard for PacBio is using a "classical" BAM format (alignment file) to store the sequences. However, this BAM has a very particular and specific PacBio header, which you can look up in detail on the [dedicated website](https://pacbiofileformats.readthedocs.io/en/3.0/BAM.html).
 
 Data from Sequel format don't need extraction (lucky you!) so you can use them directly in downstream PacBio programs.
 
