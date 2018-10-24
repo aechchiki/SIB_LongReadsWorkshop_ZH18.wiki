@@ -55,7 +55,7 @@ This material should provide a first-steps support on how to operate with long r
 
 * Transcriptome assembly assessment
   * [[Introduction|TranscriptomeIntro]]
-  * [[Quality Metrics |TranscriptomeMetrics]]
+  * [[Alignmetn |TranscriptomeAln]]
   * [[Reference-based methods|TranscriptomeRefBased]]
   * [[Checkpoint|Checkpoint6]]
 
