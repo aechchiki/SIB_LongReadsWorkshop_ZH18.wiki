@@ -1,6 +1,6 @@
 # Read extraction
 
-## ONT MinION format: fast5
+## ONT MinION format: fast5
 
 ### How raw data is generated
 
@@ -12,7 +12,7 @@ The electric signal information is stored in fast5 files (a type of HDF), one fa
 
 Note: if the fast5 files are not basecalled, this will not work.
 
-### Extraction
+### Extraction
 
 We will practice extraction on RNA sequencing data.
 
