@@ -41,22 +41,25 @@ This material should provide a first-steps support on how to operate with long r
 
 * Transcriptome "assembly"
   * [[ Introduction | IntroTranscriptome ]]
+  * Transcriptome "assembly"
+    * [[ PacBio: IsoSeq pipeline | TranscriptomeAsmPB]]
+    * [[ MinION: full-reads | TranscriptomeAsmONT]]
   * [[ "Assembly" | TranscriptomeAsm]]
   * [[ Checkpoint | Checkpoint4 ]]
 
 * Genome assembly assessment
   * [[ Introduction | GenomeIntro ]]
-  * [[ Quality metrics | GenomeMetrics ]]
-  * [[ Reference-based methods | GenomeRefBased ]]
-  * [[ Contamination | GenomeContamination ]]
-  * [[ Post-assembly steps | GenomePost ]]
+  * [[ Quality metrics | GenomeMetrics ]]
+  * [[ Reference-based methods | GenomeRefBased ]]
+  * [[ Contamination | GenomeContamination ]]
+  * [[ Post-assembly steps | GenomePost ]]
   * [[ Checkpoint | Checkpoint5 ]]
 
 * Transcriptome assembly assessment
   * [[ Introduction | TranscriptomeIntro ]]
-  * [[ Quality Metrics | TranscriptomeMetrics ]]
-  * [[ Reference-based methods | TranscriptomeRefBased ]]
-  * [[ Post-assembly steps | TranscriptomePost ]]
+  * [[ Quality Metrics | TranscriptomeMetrics ]]
+  * [[ Reference-based methods | TranscriptomeRefBased ]]
+  * [[ Post-assembly steps | TranscriptomePost ]]
   * [[ Checkpoint | Checkpoint6 ]]
 
 * [[Acknowledgements | Acknowledgements]]
