@@ -1,10 +1,15 @@
-# Practical Information
+# Reproducibility
+*Section: Practical Information [4/4].*
 
-## Reproducibility
+## Keep track of your commands 
 
-We suggest you keep record of all the exact commands that you will use in this tutorial into a text file (e.g. using [Atom](https://atom.io/)).
+We suggest you keep record of all the exact commands that you will use in this tutorial into a text file (for example, using [Atom](https://atom.io/) or similar). This will help you keeping track of your progress and us in case of debugging needs. 
 
-The (1) data, (2) Docker image and (3) this wiki itself, needed to reproduce this tutorial, are publicly accessible. You can thus also work on this tutorial remotely or share it with some colleague.
+## Stay open
+
+Don't worry. This wiki, the Docker image and the Data we will use in this hands-on are publicly accessible, and will stay available even after the course is over (save the link or "Star" the repo!). 
+
+You can thus also work on this tutorial remotely, when the course is over, or share the link with interested colleagues.
 
 # Next
 
@@ -12,4 +17,4 @@ The (1) data, (2) Docker image and (3) this wiki itself, needed to reproduce thi
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
