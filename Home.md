@@ -1,10 +1,5 @@
 Welcome to the "wiki"-practicals of "Bioinformatics of Long Read Sequencing", ed. Zürich 2018.
 
-# Long Reads Workshop
-
-This material should provide a first-steps support on how to operate with long reads using command line tools. The goal is to provide a starting point for researchers that are familiar with next generation data and Unix operations but new to long read sequencing.
-
-
 # Table of content
 
 * [[ Contributors | Contributors ]]
