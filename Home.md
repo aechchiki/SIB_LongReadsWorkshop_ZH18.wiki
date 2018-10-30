@@ -1,4 +1,4 @@
-Welcome to the wiki of the **SIB training: Bioinformatics of Long Reads Sequencing 2018** !
+Welcome to the "wiki"-practicals of "Bioinformatics of Long Read Sequencing", ed. Zürich 2018.
 
 # Long Reads Workshop
 
