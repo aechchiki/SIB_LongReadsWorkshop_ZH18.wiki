@@ -1,35 +1,29 @@
-# Introduction
+# Technologies in short 
+*Section: Introduction [1/4].*
 
-We will discuss here [PacBio](##Pacific_Biosciences_(PacBio)) and [Oxford Nanopore](##Oxford_Nanopore_(ONT)) sequencing technologies.
-
-If not really interested to look at this now, you can skip to [[ Next | Data ]] section directly. 
+We will discuss here [PacBio](##Pacific_Biosciences_(PacBio)) and [Oxford Nanopore](##Oxford_Nanopore_(ONT)) sequencing technology, in a concise manner, with enough detail to deal with data later on. 
 
 ## Pacific Biosciences (PacBio)
 
-Two main sequencing platforms are commercialized by PacBio: [RSII](https://cnafinance.com/wp-content/uploads/2015/10/Pacific-Biosciences-of-California-PACB-Stock-News.jpg) and [Sequel](https://www.pacb.com/products-and-services/sequel-system/). Both are currently used.
+### PacBio platforms
 
-The data provided by those platforms changes in the format of delivery (which we will explore later on), but not in the sequencing principle.
+Two main sequencing platforms are currently commercialized by PacBio: [RSII](https://cnafinance.com/wp-content/uploads/2015/10/Pacific-Biosciences-of-California-PACB-Stock-News.jpg) and [Sequel](https://www.pacb.com/products-and-services/sequel-system/). The data provided by those platforms changes in the format of delivery (which we will explore later on), but not in the sequencing principle.
 
-### PacBio Sequencing
+### PacBio sequencing principle
 
 PacBio sequencing is based on the [SMRT](https://www.pacb.com/smrt-science/smrt-sequencing/) (Single Molecule Real Time) sequencing. Here you can find a [video](https://youtu.be/v8p4ph2MAvI) briefly explaining it.
 
-In short, SMRT sequencing happens in microwells called ZMWs (Zero Mode Waveguides) directly on the sequencing flowcell (SMRTcell). At the bottom of each ZMWs, a natural polymerase incorporates complementary bases to a DNA fragment. The polymerase continuously 'reads' the fragment to be sequenced, which has to be prepared with hairpin adapters (SMRTbell), where the polymerase can bind to start reading the template. SMRTbells are ligated on both sides of each DNA fragment (double-stranded), forming a circular sequence:
-
-![SMRTcell](http://getfilings.com/sec-filings/100920/PACIFIC-BIOSCIENCES-OF-CALIFORNIA-INC_S-1.A/g93531ifc.jpg)
-
-![SMRT-sequencing](https://images.nature.com/full/nature-assets/nbt/journal/v27/n2/images/nbt0209-150-F1.gif)
-
-![SMRTbell](http://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs40793-017-0239-1/MediaObjects/40793_2017_239_Fig1_HTML.gif)
+In short, SMRT sequencing happens in microwells called ZMWs (Zero Mode Waveguides) directly on the sequencing flowcell (SMRTcell). At the bottom of each ZMWs, a natural polymerase incorporates complementary bases to a DNA fragment. The polymerase continuously 'reads' the fragment to be sequenced, which has to be prepared with hairpin adapters (SMRTbell), where the polymerase can bind to start reading the template. SMRTbells are ligated on both sides of each DNA fragment (double-stranded), forming a circular sequence.
 
 ### PacBio reads
 
-The complete sequence is called a "polymerase read". After the adapter sequences are removed, the sequence is split into "subreads". The consensus of subreads is called a "circular consensus read" (CCS) or "read of insert" (ROI).
+The complete sequence is called a "polymerase read". After the adapter sequences are removed, the sequence is split into "subreads". The consensus of subreads is called a "circular consensus read" (CCS) or "read of insert" (ROI). 
+
+*Note* The fragments to be sequenced can differ in length. For a given sequencing time, short DNA fragments will be read many times, while long fragments may be read just few times completely. This will become particularly important when dealing with transcriptome data (cDNA).
+
+Here is a visual overview of the PacBio reads:
 
 ![PB-reads](http://files.pacb.com/software/smrtanalysis/2.2.0/doc/smrtportal/help/!SSL!/Webhelp/3Part_Reads_Def.png)
-
-
-Note that the fragments to be sequenced can differ in length. for a given sequencing time, thus, short DNA fragments will be read many times, while long fragments may be read just few times completely. This will become particularly important when dealing with transcriptome (cDNA).
 
 ### PacBio in numbers
 
@@ -50,19 +44,26 @@ Both:
 - achieve high consensus accuracies (>99.999%) for whole genome sequencing high fidelity (>99% accuracy) for amplicon and RNA sequencing
 - provide data free of systematic errors
 
+
 ## Oxford Nanopore (ONT)
 
-As it was introcuced in the morning talks, there are many ONT applications these days. The data provided by those platforms is pretty much the same, including the format. However, depending on the chemistry type, you might encounter different "consensus" data type (2D and 1D²). The [sequencing principle](https://www.youtube.com/watch?v=hs0FdiTHMbc), though, remains the same. In this tutorial, we will deal with data provided by [MinION sequencer](https://nanoporetech.com/products/minion).
+### ONT platforms
+
+There are many ONT platforms available these days (as it was introduced in the morning talks), each with its own applications. The data provided by those platforms is pretty much of the same type. 
 
 ### ONT sequencing
 
-Here you can find a [video](https://youtu.be/GUb1TZvMWsw) briefly explaining the technology.
+Here you can find a [video](https://youtu.be/GUb1TZvMWsw), briefly explaining the technology.
 
 Sequencing calls on a MinION platform are based on the detection of electric signal recorded through the nanopores of the flowcell, as the DNA/cDNA fragment passes through it. The nanopores are distributed all over the surface of the MinION flowcell. The fragments to be sequenced are processed with library preparation, then added on the flowcell, and they are guided inside the nanopores by an enzyme standing on top of them. These enzymes unwind the fragments (double-stranded) at the aperture of the nanopore, so a single-stranded DNA can pass through it. While passing through the nanopore, the electrical current is disrupted by the charges of the nucleotides that pass through it. The disruption of charge defines then the nature of the nucleotides flowing through the nanopore.
 
-![minion-seq](https://f1000researchdata.s3.amazonaws.com/manuscripts/12992/67b61c84-051d-4e99-9453-4379522c2f0b_figure1.gif)
-
 ### ONT reads
+
+Depending on the type of [nanopores](https://nanoporetech.com/how-it-works/types-of-nanopores) on the flowcell, also called "chemistry", you might encounter different "consensus" data type (mainly 2D and 1D²). The [sequencing principle](https://www.youtube.com/watch?v=hs0FdiTHMbc), though, remains the same. In this tutorial, we will deal with data provided by [MinION sequencer](https://nanoporetech.com/products/minion).
+
+Here is an overview of the ONT reads: 
+
+![minion-read](https://drive.switch.ch/index.php/s/KEVh2SC2Ss84cwa)
 
 #### 2D consensus
 
@@ -88,4 +89,4 @@ MinION:
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
