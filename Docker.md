@@ -1,16 +1,33 @@
-# Technical information
+# Docker
+*Section: Technical Information [1/2].*
 
-## Docker
+## Compute on a cloud!
 
-We have prepared a docker image, including all the software you will need in this tutorial. You will need to:
+In order to avoid OS-specific issues concerning computation or software installation, we prepared a Docker image (a container) including all the software you will need in this tutorial. 
 
-- install [docker](https://docs.docker.com/engine/installation/)
-- get [the docker image made for this tutorial](UPDATE!)
-- run the docker image `docker run`
+You need to download, install and access such Docker image, through simple steps: 
 
-More options are explained in the documentation of the docker image. Take a tour!
+- install [Docker](https://docs.docker.com/engine/installation/)
+- download the [Docker image](https://hub.docker.com/r/wgharib/long-reads/): 
+  - `cd /user/local/dir/; docker pull wgharib/long-reads`
 
-If you would like to learn more about Docker, have a look at this tutorial : [Reproducible research using Docker](https://www.bc2.ch/2017/program/tutorials/t5/).
+- follow the [instructions](https://hub.docker.com/r/wgharib/long-reads/):
+  - in a terminal: 
+    - `docker run -v </user/local/dir/>:/home/training -p 8000:80 -p 9000:443 -d wgharib/long-reads`
+
+  - in a browser (this will be the place you will use for computation): 
+    - connect to `localhost:9000`
+    - click "Gate one"
+    - click "terminal ssh"
+    - hit <Enter> twice
+    - type in user credentials: `user: training`; `password: training`
+
+  - in a separate browser tab (this will be the place you will use to visually explore files): 
+    - connect to `localhost:8000` 
+
+## Learn more about Docker
+
+Whenever you have time - not now ;) - check Walid's tutorial about how to make [Reproducible research using Docker](https://www.bc2.ch/2017/program/tutorials/t5/).
 
 
 # Next
@@ -19,4 +36,4 @@ If you would like to learn more about Docker, have a look at this tutorial : [Re
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
