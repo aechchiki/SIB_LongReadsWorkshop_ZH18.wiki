@@ -14,7 +14,7 @@ If you feel fine with Unix with that, you can jump to Next ;)
 
 # Next
 
--  [[ Docker | Docker ]]: computing platform
+-  [[ Technologies in short| Technologies]]
 
 # Back
 
