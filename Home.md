@@ -11,8 +11,8 @@ Welcome to the "wiki"-practicals of "Bioinformatics of Long Read Sequencing", ed
   * [[ Reproducibility | Reproducibility ]]
 
 * Technical Information
-  * [[ Unix refresh | Unix ]]
   * [[ Docker | Docker ]]
+  * [[ Unix refresh | Unix ]]
 
 * Introduction
   * [[ Technologies in short | Technologies ]]
