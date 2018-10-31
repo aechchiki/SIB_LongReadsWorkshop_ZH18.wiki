@@ -19,11 +19,10 @@ Welcome to the "wiki"-practicals of "Bioinformatics of Long Read Sequencing", ed
   * [[ File organisation | Files ]]
   * [[ Checkpoint | Checkpoint1 ]]
 
-* Data
-  * Formats, Data download and Extraction
-    * [[ MinION: fast5 | Formats_fast5]]
-    * [[ PacBio: RSII HDF| Formats_RSII]]
-    * [[ PacBio: Sequel BAM| Formats_Sequel]]
+* Raw data: download & extraction
+  * [[ ONT: fast5 | Formats_fast5]]
+  * [[ PacBio: RSII HDF | Formats_RSII]]
+  * [[ PacBio: Sequel BAM | Formats_Sequel]]
   * [[ Checkpoint | Checkpoint2 ]]
 
 * Genome assembly
