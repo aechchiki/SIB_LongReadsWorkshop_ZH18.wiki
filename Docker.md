@@ -5,6 +5,8 @@
 
 In order to avoid OS-specific issues concerning computation or software installation, we prepared a Docker image (a container) including all the software you will need in this tutorial. 
 
+*Note*: downloading this image will take about 3Gb space on your machine.
+
 You need to download, install and access such Docker image, through simple steps: 
 
 - install [Docker](https://docs.docker.com/engine/installation/)
