@@ -16,7 +16,6 @@ Welcome to the "wiki"-practicals of "Bioinformatics of Long Read Sequencing", ed
 
 * Introduction
   * [[ Technologies in short | Technologies ]]
-  * [[ Data | Data]]
   * [[ File organisation | Files ]]
   * [[ Checkpoint | Checkpoint1 ]]
 
