@@ -1,66 +1,53 @@
-# Introduction
-
-## File organisation
+# File organization
+*Section: Introduction [2/4].*
 
 Organization is important to avoid getting lost in your data.
 
-For our tutorial, we suggest you to use a nested organization per sequencing technology, for example like follows:
+## Subfolders
+
+For this tutorial, we suggest you to use a nested organization (e.g. considering data/script/analysis type). A possibility can be:
 
 ```
-~/minion/2d/
-        /1d2/
- /pacbio/rs2
-        /sequel
- /reference/dna
-           /rna
- /scripts
- # etc
+aechchik@danio:~/Downloads/lr_zh18$ find . -type d -links 2
+./data/rna/minion/1_raw/
+./data/rna/minion/2_extraction/
+./data/rna/minion/3_quality/
+./data/rna/minion/4_transcriptome/
+(...)
+./reference/
+./scripts/
 ```
 
-The ideal use of this nested organization would be to navigate to the corresponding sub-folder when you are dealing with that particular kind of data.
-
-## Write commands into scripts
-
-We suggest you to keep a close track on what exactly you are doing. Thus, we recommend you to save all the executed commands into text files or scripts. The command line language we will use in this tutorial is bash.
-
-To create your source script on server, simply use your favorite text editor - as suggestion, use [vim](https://en.wikipedia.org/wiki/Vim_(text_editor)):
+To save some typing, you can assign these directories to bash variables, using full-path. For example:
 
 ```
-cd ~/scripts
-vim <script_name>.sh
+SCRIPTS="/Users/aechchik/Downloads/lr_zh18/scripts/" 
+  # make sure you include the last "/" for folders
 ```
 
-## Some notes about Vim
+Doing so, you can:  
+- simply move to it from anywhere 
+  - example: `cd $SCRIPTS`
+- create new files in it from anywhere
+  - example: `vim $SCRIPTS"test.sh"`
+    - this will basically add string "test.sh" to string stored in var `$SCRIPTS` 
 
-Vim comes in two modes: "command" and "insert" mode. You can distinguish these modes by the footer at the very bottom of your file - it will display `-- INSERT --` if you are in "insert" mode. All you need to keep in mind for this tutorial is the following:
-* you should use "insert" mode to modify your file content, and "command" mode to save the file and exit the editor
-* to enter the insert mode, press `i`: this allows you to insert text at the cursor position
-* to delete text when in insert mode, just press `return` key (as you would normally do on a GUI editor)
-* to exit the insert mode, press `esc` key - you are now in command mode
-* to save the file in command mode, type: `:w`
-* to save the file and quit the editor in command mode, type: `:wq!`
+## Scripts
 
-Be sure that your script has extension `.sh` (for shell script). Be sure that your script includes a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)), to specify the interpreter we want to use for the script content. As we said before, we are using the Bash shell for interpretation, so your script should look like this:
+As previously mentioned, you can use a text editor to keep track of your commands. This text editor can be local (e.g. Atom) or on the Docker machine.
 
-```
-#!/usr/bin/env bash
+In Docker, we installed embedded editors that might be useful for you:
+  - [vim](https://en.wikipedia.org/wiki/Vim_(text_editor))
+    - in case you need it, we prepared a mini [vim-refresher]() for our purposes
+  - [nano](https://en.wikipedia.org/wiki/GNU_nano)
 
-<commands>
-```
-
-Save the script in your `$scripts` directory, then make it executable:
-
-```
-chmod +x <script_name>.sh
-```
-
-Et voilà! You prepared a script that can be executed
-
-```
-cd ~/pacbio/rs2
-~/scripts/<script_name>.sh
-cd ~
-```
+We will be using bash for script interpretation, unless otherwise mentioned. Make sure to:
+  - include suitable extension 
+    - i.e. `.sh` (for shell script)
+  - specify the interpreter
+    - i.e. add `#!/usr/bin/env bash` to the very top of your script
+  - make your script executable
+    - i.e. `chmod +x <script_name>.sh`
 
 # Next
 
@@ -68,4 +55,4 @@ cd ~
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
