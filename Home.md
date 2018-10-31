@@ -19,7 +19,7 @@ Welcome to the "wiki"-practicals of "Bioinformatics of Long Read Sequencing", ed
   * [[ File organisation | Files ]]
   * [[ Checkpoint | Checkpoint1 ]]
 
-* Raw data: download & extraction
+* Data
   * [[ ONT: fast5 | Formats_fast5]]
   * [[ PacBio: RSII HDF | Formats_RSII]]
   * [[ PacBio: Sequel BAM | Formats_Sequel]]
