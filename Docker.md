@@ -11,18 +11,23 @@ You need to download, install and access such Docker image, through simple steps
 
 - install [Docker](https://docs.docker.com/engine/installation/)
 - download the [Docker image](https://hub.docker.com/r/wgharib/long-reads/): 
-  - `cd /user/local/dir/; docker pull wgharib/long-reads`
+  - `cd </user/local/dir/>`
+    - for example: `cd /Users/aechchik/Downloads/; `
+  - `docker pull wgharib/long-reads`
 
 - follow the [instructions](https://hub.docker.com/r/wgharib/long-reads/):
   - in a terminal: 
     - `docker run -v </user/local/dir/>:/home/training -p 8000:80 -p 9000:443 -d wgharib/long-reads`
+      - for example: `docker run -v /Users/aechchik/Downloads/:/home/training -p 8000:80 -p 9000:443 -d wgharib/long-reads`
 
   - in a browser (this will be the place you will use for computation): 
     - connect to `localhost:9000`
     - click "Gate one"
     - click "terminal ssh"
     - hit <Enter> twice
-    - type in user credentials: `user: training`; `password: training`
+    - type in user credentials: 
+      - user: `training`
+      - password: `training`
 
   - in a separate browser tab (this will be the place you will use to visually explore files): 
     - connect to `localhost:8000` 
