@@ -1,5 +1,5 @@
 # Technologies in short 
-*Section: Introduction [1/4].*
+*Section: Introduction [1/3].*
 
 We will discuss here [PacBio](##Pacific_Biosciences_(PacBio)) and [Oxford Nanopore](##Oxford_Nanopore_(ONT)) sequencing technology, in a concise manner, with enough detail to deal with data later on. 
 
