@@ -1,5 +1,5 @@
 # File organization
-*Section: Introduction [2/4].*
+*Section: Introduction [2/3].*
 
 Organization is important to avoid getting lost in your data.
 
