@@ -23,6 +23,7 @@ Welcome to the "wiki"-practicals of "Bioinformatics of Long Read Sequencing", ed
   * [[ ONT: fast5 | Formats_fast5]]
   * [[ PacBio: RSII HDF | Formats_RSII]]
   * [[ PacBio: Sequel BAM | Formats_Sequel]]
+  * [[ Quality check | Quality]]
   * [[ Checkpoint | Checkpoint2 ]]
 
 * Genome assembly
