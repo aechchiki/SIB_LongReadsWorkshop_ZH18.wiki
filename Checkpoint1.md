@@ -1,14 +1,15 @@
-# Introduction
+# Checkpoint 1
+*Section: Introduction [3/3].*
 
 ## Test your knowledge
 
-You should be able to answer these questions if you went through the Introduction part.
-
-* How many DNA molecules are sequenced at the same time in one ZMW well or within one pore?
+* How many DNA molecules are sequenced at the same time in one ZMW well? And within one pore?
 
 * What's the difference between "subreads" and "CCS"/"ROI" reads (PacBio)?
 
 * What changes between 2D and 1D² reads (MinION)?
+
+* What are the current advantages of MinION as compared to PacBio sequencers? And the downfalls?
 
 # Next
 
@@ -16,4 +17,4 @@ You should be able to answer these questions if you went through the Introductio
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
