@@ -12,7 +12,7 @@ Welcome to the "wiki"-practicals of "Bioinformatics of Long Read Sequencing", ed
 
 * Technical Information
   * [[ Docker | Docker ]]
-  * [[ Unix refresh | Unix ]]
+  * [[ Unix | Unix ]]
 
 * Introduction
   * [[ Technologies in short | Technologies ]]
