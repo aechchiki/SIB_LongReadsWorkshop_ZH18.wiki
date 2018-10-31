@@ -38,7 +38,7 @@ As previously mentioned, you can use a text editor to keep track of your command
 
 In Docker, we installed embedded editors that might be useful for you:
   - [vim](https://en.wikipedia.org/wiki/Vim_(text_editor))
-    - in case you need it, we prepared a mini [vim-refresher]() for our purposes
+    - in case you need it, we prepared a mini [vim-refresher](https://github.com/aechchiki/SIB_LongReadsWorkshop_ZH18/blob/master/supplement_md/Vim_basics.md) for our purposes
   - [nano](https://en.wikipedia.org/wiki/GNU_nano)
 
 We will be using bash for script interpretation, unless otherwise mentioned. Make sure to:
