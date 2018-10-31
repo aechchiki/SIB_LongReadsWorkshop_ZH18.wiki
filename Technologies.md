@@ -85,7 +85,7 @@ MinION:
 
 # Next
 
-- [[ Data | Data ]]
+- [[ File organisation | Files ]]
 
 # Back
 
