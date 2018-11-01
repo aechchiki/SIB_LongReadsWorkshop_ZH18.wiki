@@ -55,7 +55,7 @@ du -sh <folder_name>
 
 ### Extract data
 
-We will use [poretools](https://github.com/arq5x/poretools) to extract the reads from basecalled fast5 to fastq format. Poretools is a toolkit for working with sequencing data from MinION. The usage is detailed in the [documentation](https://poretools.readthedocs.io/en/latest/).
+We will use [poretools](https://github.com/arq5x/poretools) to extract the reads from basecalled fast5 to fasta/q format. Poretools is a toolkit for working with sequencing data from MinION. The usage is detailed in the [documentation](https://poretools.readthedocs.io/en/latest/).
 
 You can access local "man-like" documentation with:
 
