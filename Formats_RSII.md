@@ -60,7 +60,7 @@ Cool, now your data are "usable" for most software.
 In case you didn't have time to try, or anything went wrong, we provide a backup:
 
 ```
-# extracted PB_RNA_RSII.
+# extracted PB_RNA_RSII.fastq
 # add here!
 ```
 
