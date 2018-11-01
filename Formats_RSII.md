@@ -22,26 +22,35 @@ In the bax.h5, you can find the basecalling information, alongside with metadata
 
 ## Extraction - OPTIONAL
 
-We will practice extraction on RNA sequencing data. This step is **NOT** compulsory, because it will take some time for the download on your machine, but you are welcome to try it if you have time. 
+We will practice extraction on RNA sequencing data (RSII). 
+
+This step is **NOT** compulsory, because it will take some time (aprox. 20min total), but you are welcome to try it if you have time (or let this go during a break). Sorry but such PacBio data won't be possible to be subsetted, thus you'll get a "real life" experience here ;) 
 
 ### Get data
 
 ```
-wget https://drive.switch.ch/index.php/s/GWPawZQIl18xsKt/download -O s1_p0.1.bax.h5.gz
-wget https://drive.switch.ch/index.php/s/E2b6AUXtFv5UfVV/download -O s1_p0.2.bax.h5.gz
-wget https://drive.switch.ch/index.php/s/CHAlwWD23vcjI6T/download -O s1_p0.3.bax.h5.gz
-wget https://drive.switch.ch/index.php/s/jogtBHHmlJJMiYa/download -O s1_p0.bas.h5.gz
+wget https://drive.switch.ch/index.php/s/GWPawZQIl18xsKt/download -O h5Ua5p8N_m160615_134828_42182_c101000182550000001823232709161602_s1_p0.1.bax.h5.gz
+wget https://drive.switch.ch/index.php/s/E2b6AUXtFv5UfVV/download -O sKMD6RWZ_m160615_134828_42182_c101000182550000001823232709161602_s1_p0.2.bax.h5.gz
+wget https://drive.switch.ch/index.php/s/CHAlwWD23vcjI6T/download -O 5Nt2FMHz_m160615_134828_42182_c101000182550000001823232709161602_s1_p0.3.bax.h5.gz
+wget https://drive.switch.ch/index.php/s/jogtBHHmlJJMiYa/download -O zIBwvvve_m160615_134828_42182_c101000182550000001823232709161602_s1_p0.bas.h5.gz
 ```
+
+*Note* since the bax/bas files are linkes to each other, we cannot rename the files either. Sorry about those long names ;)
 
 ### Extract data
 
-We will use [pbh5tools](https://github.com/PacificBiosciences/pbh5tools) for extraction. This is a set of python scripts to extract fasta/q from h5 reads. The usage is detailed in the [documentation](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst). 
+We will use a subset of [pbh5tools](https://github.com/PacificBiosciences/pbh5tools) for extraction. This is a set of python scripts to extract fasta/q from h5 reads. The usage is detailed in the [documentation](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst). For extraction, we will need [`bash5tools.py`](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst#tool-bash5toolspy) utility.
 
-For extraction, we will need [`bash5tools.py`](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst#tool-bash5toolspy) utility:
+To access usage and local documentation:
+
+```
+bash5tools.py -h
+```
+
+To extract those reads, we suggest:
 
 ```
 bash5tools.py <file.bas.h5> --outFilePrefix <prefix> --readType subreads --outType fastq
-gzip -9 <prefix>.fastq
 ```
 
 ## You're done!
@@ -51,8 +60,8 @@ Cool, now your data are "usable" for most software.
 In case you didn't have time to try, or anything went wrong, we provide a backup:
 
 ```
+# extracted PB_RNA_RSII.
 # add here!
-
 ```
 
 # Next
