@@ -9,7 +9,12 @@ This is a general-purpose course, especially targeted for computational biologis
 
 This tutorial was developed for the SIB workshop ["Bioinformatics of Long Read Sequencing"](https://www.sib.swiss/training/course/2018-11-longreads) (ed. Zürich 2018). 
 
-You will also be granted access to a `[SIB platform] - TODO` only available to registered participants from where you can download slides for morning talks, afternoon support and access the feedback form.
+You will also be granted access to the dedicated [SIB platform](https://edu.sib.swiss/course/view.php?id=365) only available to registered participants from where you can:
+- download the morning talks
+- download the afternoon support
+- access the feedback form
+
+You should have received the credentials by e-mail.
 
 ## Sticky notes
 
