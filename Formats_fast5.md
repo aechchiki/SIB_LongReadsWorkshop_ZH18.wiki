@@ -23,8 +23,11 @@ Remember to move to the suitable `$DIR` so that you won't lose the organisation.
 
 ### Get data
 
+For info, this is a subset of *D. melanogaster* whole-transcriptome RNA experiment (R9 chemistry):
+
 ```
 wget https://drive.switch.ch/index.php/s/184F1Pc5LO3lczS/download -O subsetf5.tar.gz
+# env. ~3min
 ```
 
 The aproximate size of the archive should be 280M. Check with:
@@ -45,6 +48,7 @@ The reads will be extracted to a folder.
 
 ```
 tar -xzvf <file>.tar.gz
+# env. ~1min
 ```
 
 The aproximate size of the extract folder should be 544M. Check with: 
@@ -63,16 +67,24 @@ You can access local "man-like" documentation with:
 poretools --help
 ```
 
-We will practice extraction to fastq using subcommand `fastq`: 
-> Extract FASTQ sequences from a set of FAST5 files"
+We will practice extraction to fastq using subcommand `fastq`. From the manual: 
+> Extract FASTQ sequences from a set of FAST5 files
 
 Poretools, as most programs when using interactive shell, uses the "screen" as stdout (standard output). To save the content to a file (our fastq file!), we need to use redirection (`>` symbol):
 
 ```
-poretools fastq <path/to/fast5_folder/>*.fast5 > <poretools_out>.fastq
+poretools fastq <path/to/fast5_folder/>*.fast5 > <poretools_out.fastq>
+# env. ~1min
 ```
 
-The aproximate size of the output should be 5.6M. You can visualize the file content with `head -n` (where <n> are the first n lines you wish to see). If all went well, this will look like a standard fastq file. 
+The aproximate size of the output should be 5.6M. You can visualize the file content with:
+
+```
+head -<n> <poretools_out.fastq>
+# n = first n lines you wish to see 
+```
+
+If all went well, this will look like a standard fastq file. 
 
 ### Zip your data
 
@@ -102,16 +114,21 @@ wget https://drive.switch.ch/index.php/s/rSJQIzwEonObKa8/download -O ONT_RNA_2D.
 
 ## What about 1D² reads ?
 
-No need to extract those, we already provide two fastq subsets to download:
+No need to extract those (boring and repetitive, as it is *exactly* using the same toolkit/commands), we already provide two fastq subsets to download:
+
+For info, this is a subset of *M. musculus* RNA experiment (R9.5 chemistry):
+
+Note that 1D² data that is called by Albacore generates two overlapping sets of files: one for the 1D basecalling script and one for the 1D² script. As for the 2D protocol, there are overlapping reads among the 1D and 1D² directories (namely, those 1D reads that generated 1D² reads).
 
 ```
 # ONT RNA 1D² reads
 wget https://drive.switch.ch/index.php/s/NUReEZpS9PvYKyt/download -O ONT_RNA_1D2_ncorr.fastq.gz
+# ~ <1min
 wget https://drive.switch.ch/index.php/s/af5fz2MwzeGpHBF/download -O ONT_RNA_1D2.fastq.gz
-
+# ~ <1min
 ```
 
-Those reads are a subset from one of the very few 1D² datasets made accessible [online]((https://zenodo.org/record/1419087#.W9mQwH6QzpR)) until now. Go thank [David](https://twitter.com/gringene_bio) - Research Fellow (bioinformatics), Malaghan Institute of Medical Research - for sharing this dataset, and made it possible to use it in this tutorial!
+Those reads are a subset from the *very few* 1D² datasets made accessible [online]((https://zenodo.org/record/1442916#.W98Uxn6QxL8)) until now. Go thank [David](https://twitter.com/gringene_bio) - Research Fellow (bioinformatics), Malaghan Institute of Medical Research - for sharing this dataset, and made it possible to use it in this tutorial!
 
 
 # Next
