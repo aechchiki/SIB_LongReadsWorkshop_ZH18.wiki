@@ -12,13 +12,13 @@ You need to download, install and access such Docker image, through simple steps
 - install [Docker](https://docs.docker.com/engine/installation/)
 - download the [Docker image](https://hub.docker.com/r/wgharib/long-reads/): 
   - `cd </user/local/dir/>`
-    - for example: `cd /Users/aechchik/Downloads/; `
+    - for example: `cd /Users/aechchik/Downloads/LRZH18/; `
   - `docker pull wgharib/long-reads`
 
 - follow the [instructions](https://hub.docker.com/r/wgharib/long-reads/):
   - in a terminal: 
     - `docker run -v </user/local/dir/>:/home/training -p 8000:80 -p 9000:443 -d wgharib/long-reads`
-      - for example: `docker run -v /Users/aechchik/Downloads/:/home/training -p 8000:80 -p 9000:443 -d wgharib/long-reads`
+      - for example: `docker run -v /Users/aechchik/Downloads/LRZH18/:/home/training -p 8000:80 -p 9000:443 -d wgharib/long-reads`
 
   - in a browser (this will be the place you will use for computation): 
     - connect to `localhost:9000`
