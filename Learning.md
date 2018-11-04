@@ -22,7 +22,9 @@ At the end of this practical, you should be able to:
 
 ## Need ECTS? 
 
-If so, please let us know as soon as possible, so that we can planify the exam procedure in function of the number of candidates.  
+If so, please let us know as soon as possible, so that we can planify the exam procedure in function of the number of candidates. 
+
+(An idea could be to schedule the exam on Nov 9th, after lunch & before Weihong's session?)
 
 # Next
 
