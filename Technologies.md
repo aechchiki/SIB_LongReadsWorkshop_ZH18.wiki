@@ -63,7 +63,7 @@ Depending on the type of [nanopores](https://nanoporetech.com/how-it-works/types
 
 Here is an overview of the ONT reads: 
 
-![minion-read](https://drive.switch.ch/index.php/s/KEVh2SC2Ss84cwa)
+![minion-read](https://image.slidesharecdn.com/longreadsequencing-wehibioinformaticsseminar-tue16june2015-150616044728-lva1-app6892/95/long-read-sequencing-wehi-bioinformatics-seminar-tue-16-june-2015-31-638.jpg?cb=1434430434)
 
 #### 2D consensus
 
