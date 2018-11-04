@@ -110,6 +110,7 @@ We provide a backup in case anything went wrong:
 ```
 # backup ONT RNA 2D reads, fastq format
 wget https://drive.switch.ch/index.php/s/rSJQIzwEonObKa8/download -O ONT_RNA_2D.fastq.gz
+# ~ <1min
 ```
 
 ## What about 1D² reads ?
