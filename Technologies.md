@@ -81,7 +81,7 @@ MinION:
 - personal sequencer, can be plugged in a laptop
 - runtime 1 min - 48 hrs
 - up to 30 Gbp yield, and up to 512 channels for simultaneous sequencing
-- read accuracy up to 99%
+- increased from < 60% to > 85% (over the last 2 years)
 
 # Next
 
