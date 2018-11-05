@@ -3,7 +3,7 @@
 - what is extraction and why do we need to do that?
 - why can't we simply use multi-purpose base quality programs (e.g. FastQC) for long-reads quality check?
 
-## MinION
+## MinION
 
 - how many "template" reads do we need to constitute a 2D read? and a 1D² read?
 
