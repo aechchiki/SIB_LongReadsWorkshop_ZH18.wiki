@@ -62,7 +62,7 @@ wget https://drive.switch.ch/index.php/s/LzXCP94TanTXaF0/download -O PBbam_subse
 
 # Next
 
-- [[ Checkpoint 2: Formats | Checkpoint2]]
+- [[Reads: Quality check|Quality check]]
 
 # Back
 
