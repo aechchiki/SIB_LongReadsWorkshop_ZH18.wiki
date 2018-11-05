@@ -27,7 +27,6 @@ For info, this is a subset of *D. melanogaster* whole-transcriptome RNA experime
 
 ```
 wget https://drive.switch.ch/index.php/s/184F1Pc5LO3lczS/download -O subsetf5.tar.gz
-# env. ~3min
 ```
 
 The aproximate size of the archive should be 280M. Check with:
@@ -48,7 +47,6 @@ The reads will be extracted to a folder.
 
 ```
 tar -xzvf <file>.tar.gz
-# env. ~1min
 ```
 
 The aproximate size of the extract folder should be 544M. Check with: 
@@ -74,7 +72,6 @@ Poretools, as most programs when using interactive shell, uses the "screen" as s
 
 ```
 poretools fastq <path/to/fast5_folder/>*.fast5 > <poretools_out.fastq>
-# env. ~1min
 ```
 
 The aproximate size of the output should be 5.6M. You can visualize the file content with:
@@ -110,7 +107,6 @@ We provide a backup in case anything went wrong:
 ```
 # backup ONT RNA 2D reads, fastq format
 wget https://drive.switch.ch/index.php/s/rSJQIzwEonObKa8/download -O ONT_RNA_2D.fastq.gz
-# ~ <1min
 ```
 
 ## What about 1D² reads ?
@@ -124,9 +120,7 @@ Note that 1D² data that is called by Albacore generates two overlapping sets of
 ```
 # ONT RNA 1D² reads
 wget https://drive.switch.ch/index.php/s/NUReEZpS9PvYKyt/download -O ONT_RNA_1D2_ncorr.fastq.gz
-# ~ <1min
 wget https://drive.switch.ch/index.php/s/af5fz2MwzeGpHBF/download -O ONT_RNA_1D2.fastq.gz
-# ~ <1min
 ```
 
 Those reads are a subset from the *very few* 1D² datasets made accessible [online]((https://zenodo.org/record/1442916#.W98Uxn6QxL8)) until now. Go thank [David](https://twitter.com/gringene_bio) - Research Fellow (bioinformatics), Malaghan Institute of Medical Research - for sharing this dataset, and made it possible to use it in this tutorial!
