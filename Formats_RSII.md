@@ -33,7 +33,7 @@ Sorry but such PacBio data won't be possible to be subset, nor rename (since the
 ### Get data
 
 ```
-
+wget https://drive.switch.ch/index.php/s/8lUxzpBiLjrXyBP/download -O RNAPBsub_h5.tar.gz
 ```
 
 ### Extract data 
