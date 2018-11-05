@@ -30,7 +30,7 @@ Doing so, you can:
   - example: `cd $SCRIPTS`
 - create new files in it from anywhere
   - example: `vim $SCRIPTS"test.sh"`
-    - this will basically add string "test.sh" to string stored in var `$SCRIPTS` 
+    - this will basically add string "test.sh" to string stored in var `$SCRIPTS`, thus creating the corresponding filename
 
 ## Scripts
 
