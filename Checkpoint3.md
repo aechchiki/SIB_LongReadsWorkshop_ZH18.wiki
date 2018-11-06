@@ -1,9 +1,9 @@
-# Genome Assembly
+# Genome Assembly: Checkpoint
 
-## Checkpoint
-
-think about it
-
+- how to choose the suitable genome assembler?
+- what are three phases of OLC assembly?
+- what is the principal difference between common assembly program for short and long reads?
+- why do we need polishing?
 
 # Next
 
@@ -12,4 +12,4 @@ think about it
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
