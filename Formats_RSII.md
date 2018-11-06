@@ -153,7 +153,7 @@ In some publications, you can still see `pls2fasta` as extraction method. This u
 
 This utility is not embedded in the current PacBio's bioconda [blasr](https://bioconda.github.io/recipes/blasr/README.html) package, but you can find it in:
 - older forks of [Blasr github](https://github.com/mchaisso/blasr/tree/8e69877f6d001b6937b117bdcdc8808c7237b181)
-- in older versions of Blasr in your cluster (if you're a [Vital-IT]( module add SequenceAnalysis/SequenceAlignment/blasr/5.3;) user)
+- in older versions of Blasr in your cluster (if you're a [Vital-IT](https://www.vital-it.ch/services/software?type=tool&term=blasr-5.3) user)
 
 However, `pls2fasta` is especially useful for data which do not contain any referenced bas file in the run (newer versions of data delivery), if you just want the fasta/q out with no intermediate passage via bam format. 
 
