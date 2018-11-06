@@ -1,6 +1,5 @@
-# Genome Assembly
-
-## Introduction
+# Introduction
+*Section: Genome Assembly [1/5].*
 
 Genome assembly refers to a process of recreation of genomic sequence out of sequencing reads.
 First assemblers were parsing read by read trying to extend the sequence with a greedy approach.
@@ -23,7 +22,7 @@ OLC stands for three steps of assembly :
 The Overlap step is computationally very intensive, naively it is a quadratic problem,
 even though there are algorithms solving it in a linear time<sup>[2](http://www.genome.org/cgi/doi/10.1101/gr.126953.111)</sup>.
 
-The Layout step simplify a graph build of read overlaps and find the path though it leading in a set of continuous genomic sequences (contigs).
+The Layout step simplifies a graph build of read overlaps and find the path though it leading in a set of continuous genomic sequences (contigs).
 
 The consensus step calls a consensus nucleotide sequence of contigs, otherwise the final assembly would have approximately error rate of raw reads. One of the assemblers we will use (Miniasm) skips this step to speed up the process.
 
