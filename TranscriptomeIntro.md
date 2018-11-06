@@ -1,6 +1,5 @@
-# Transcriptome assessment
-
-## Introduction
+# Introduction
+*Section: Transcriptome assessment [1/5].*
 
 Now that you have your transcriptome from PacBio and MinION, we can go check the actual content of these files and get an overview of what are the transcripts that we have assembled. For this, we propose two methods here: (1) aligning the assemblies to the reference genome in splice-aware mode and (2) compare these alignments to the reference transcriptome.
 
