@@ -33,12 +33,11 @@ Welcome to the "wiki"-practicals of "Bioinformatics of Long Read Sequencing", ed
   * [[Polishing|GenomePolish]]
   * [[ Checkpoint | Checkpoint3 ]]
 
-* Transcriptome "assembly"
+* Long-reads Transcriptome 
   * [[ Introduction | IntroTranscriptome ]]
-  * Transcriptome "assembly"
-    * [[ PacBio: IsoSeq pipeline | TranscriptomeAsmPB]]
-    * [[ MinION: full-reads | TranscriptomeAsmONT]]
-  * [[Checkpoint|Checkpoint4]]
+  * [[PacBio: IsoSeq pipeline | TranscriptomeAsmPB]]
+  * [[ ONT: consensus reads | TranscriptomeAsmONT]]
+  * [[Checkpoint | Checkpoint4]]
 
 * Genome assembly assessment
   * [[ Introduction | GenomeIntro ]]
@@ -47,7 +46,7 @@ Welcome to the "wiki"-practicals of "Bioinformatics of Long Read Sequencing", ed
   * [[ Contamination | GenomeContamination ]]
   * [[ Checkpoint | Checkpoint5 ]]
 
-* Transcriptome assembly assessment
+* Transcriptome assessment
   * [[Introduction|TranscriptomeIntro]]
   * [[Alignmetn |TranscriptomeAln]]
   * [[Reference-based methods|TranscriptomeRefBased]]
