@@ -1,4 +1,5 @@
 # Visualisation of the assembly graph
+*Section: Genome Assembly [3/5].*
 
 ## Bandage
 
