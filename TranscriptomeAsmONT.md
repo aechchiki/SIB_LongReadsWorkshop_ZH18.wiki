@@ -8,6 +8,10 @@ We will thus present here a method allowing to correct the MinION reads using th
 
 If you are interested in aspects of error correction, we suggest you to take a look on [this report](https://hal.inria.fr/hal-01463694/document), listing and evaluating the most common error correction software. Here, the authors presented both hybrid and non-hybrid correctors. Hybrid methods use complementary short-reads data, while non-hybrid approaches self-correct reads by exploiting overlap of high-coverage data.
 
+## Actually... you have the isoforms already!
+
+How to get the corrected ones? We'll let you think a little bit... :)
+
 ## Non-hybrid correction
 
 NOTE: this is *NOT* advised if your dataset contains data from genes with multiple transcript isoforms.
@@ -43,7 +47,7 @@ wget https://drive.switch.ch/index.php/s/15CrVZKlo2ZOHaN/download -O corrected.f
 
 # Next
 
-- [[Checkpoint: transcriptome "assemnbly"|Checkpoint4]]
+- [[Checkpoint: transcriptome "assembly" |Checkpoint4]]
 
 # Back
 
