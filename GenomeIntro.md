@@ -1,5 +1,7 @@
 # Genome assembly assessment
 
+*Section: Genome assembly assessment [1/4].*
+
 ## Introduction
 
 We have assembled genome, now we would like to find out what is the quality of all the assemblies.
@@ -15,4 +17,4 @@ The reference-free metrics require some assumptions, the comparison of continuit
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
