@@ -1,6 +1,5 @@
-# Genome assembly assessment
-
-## Genome contamination
+# Genome contamination
+*Section: Genome assembly assessment [4/5].*
 
 In many cases, the isolation of DNA from one organism impossible.
 In these cases it is important to remove contaminants from the assembly.
@@ -24,4 +23,4 @@ There is also a tool [Anvi’o](http://merenlab.org/software/anvio/) focused on 
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
