@@ -39,7 +39,7 @@ wget https://drive.switch.ch/index.php/s/fhH7oLIQ95EGuPt/download -O pacbioIS_su
 
 # Next
 
-- [[Genome Assembly | TranscriptomeAsmONT]]
+- [[Transcriptome - ONT| TranscriptomeAsmONT]]
 
 # Back
 
