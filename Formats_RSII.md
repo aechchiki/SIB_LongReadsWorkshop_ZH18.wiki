@@ -7,11 +7,16 @@ In PacBio, the basecalling is done according to the corresponding base-level inc
 
 ## Content of bax.h5 and bas.h5 files
 
-Optical raw data per RSII SMRTcell is stored in a bas.h5 (a type of [HDF](https://en.wikipedia.org/wiki/Hierarchical_Data_Format)) and three associated bax.h5 (each one containing a consecutive part of the nucleotide incorporation movie).
+Optical raw data per RSII SMRTcell is stored in:
+  - three associated `bax.h5`, each one containing a consecutive part of the nucleotide incorporation movie
+  - a `bas.h5`, now optional
+  - a meta-file `xml`, including sequencing run log
 
-In the bax.h5, you can find the basecalling information, alongside with metadata about the sequencing run and instrument settings. The bas.h5 file is basically there to link the bax.h5 files and contains run metadata. You can find extensive documentation about bas.h5 archive layout [here](http://files.pacb.com/software/instrument/2.0.0/bas.h5%20Reference%20Guide.pdf).
+Such `h5` files are a type of [HDF](https://en.wikipedia.org/wiki/Hierarchical_Data_Format)). In the `bax.h5`, you can find the basecalling information, alongside with metadata about the sequencing run and instrument settings. The `bas.h5` file is basically there to link the `bax.h5` files. You can find [here](http://files.pacb.com/software/instrument/2.0.0/bas.h5%20Reference%20Guide.pdf) extensive documentation about PacBio `.h5` archive layout .
 
-[Here](https://downloads.pacbcloud.com/public/dataset/Alzheimer_IsoSeq_2016/raw_movie_files/) you can see how a "real" run looks like. For a given movie (1 flowcell) within the run:
+You can see how a "real" run looks like [here](https://downloads.pacbcloud.com/public/dataset/Alzheimer_IsoSeq_2016/raw_movie_files/). 
+
+For a given movie (1 flowcell) in the run:
 
 ```
 [   ] m141129_125831_42161_c100698142550000001823143403261592_s1_p0.1.bax.h5      2014-11-29 13:05  7.8G
@@ -20,27 +25,28 @@ In the bax.h5, you can find the basecalling information, alongside with metadata
 [TXT] m141129_125831_42161_c100698142550000001823143403261592_s1_p0.metadata.xml  2014-11-29 13:14  4.0K
 ```
 
-! Note: you can directly jump at the end of this page and get the fastq reads you need for later.
+! Practical note: if you don't want/can't to dive in the "Optional" part(s), you can directly jump at the end of this page and get the fastq reads you need for later on. If you want to continue, be aware that we will practice extraction on RNA sequencing data (RSII). 
 
-## Extraction - OPTIONAL
+The following steps are **NOT** compulsory, because they will take some time, especially for data download. Also, sorry but `.h5` PacBio data won't be possible to be subset, nor rename (since the bax/bas files are linked to each other), thus you'll get a "real life" experience here ;) 
 
-We will practice extraction on RNA sequencing data (RSII). 
+You are very welcome to try extraction if you have time or just curious (or let this go during a break), especially the Bioconda part, very fashionable lately. 
 
-This step is **NOT** compulsory, because it will take some time, but you are welcome to try it if you have time or just curious (or let this go during a break). 
 
-Sorry but such PacBio data won't be possible to be subset, nor rename (since the bax/bas files are linked to each other), thus you'll get a "real life" experience here ;) 
+## OPTIONAL!  Extraction: `pbh5tools` 
 
 ### Get data
 
 ```
-wget https://drive.switch.ch/index.php/s/8lUxzpBiLjrXyBP/download -O RNAPBsub_h5.tar.gz
+# update bax.h5.gz to switch drive (3x) + 1 .bas.h5
 ```
 
 ### Extract data 
 
-First, extract the data from the zipped folder (hint: use `tar -xzvf`).
+First, extract the data from the zipped format. 
 
-We will use a tool in [pbh5tools](https://github.com/PacificBiosciences/pbh5tools) for extraction. This is a set of python scripts to extract fasta/q from h5 reads. The usage is detailed in the [documentation](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst). For extraction, we will need [`bash5tools.py`](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst#tool-bash5toolspy) utility.
+We will use a tool in [pbh5tools](https://github.com/PacificBiosciences/pbh5tools) for extraction. This is a set of python scripts to extract fasta/q from h5 reads. Usage is detailed in the [documentation](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst). For extraction, we will need [`bash5tools.py`](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst#tool-bash5toolspy) utility.
+
+The software is installed in the docker image you have. 
 
 To access usage and local documentation use flag `-h`. From manual: 
 > The bash5tools.py provides mechanisms to extract basecall information from bas.h5 files.
@@ -56,25 +62,100 @@ To extract only the CCS reads:
 python bash5tools.py --outFilePref <ccs_prefix> --outType fastq --readType CCS --minLength 100 <input.bas.h5>
 ```
 
-## Wanna have more fun?
+## OPTIONAL! Extraction: bax2bam via PacBio bioconda
 
-For future reference, you could also have extracted the subreads using `pls2fasta` utility embedded in PacBio's bioconda [blasr](https://bioconda.github.io/recipes/blasr/README.html) package. This is especially useful for data which do not contain any referenced bas file in the run (newer versions of data delivery).
+A workaround when you have those *.bax files is to convert them to bam, then fasta/q. This is very easily done using PacBio's bioconda packages. You'll learn more about PacBio's BAM in the [[next section | Formats_Sequel]] 
 
-You only need to: 
+### Get data
+
+```
+# update bax.h5.gz to switch drive (3x) + 1 .bas.h5
+```
+
+### Bioconda recipe: `bax2bam`
+
+You need to: 
+
 - install `conda` [(3.7)](https://conda.io/miniconda.html):
   - get the installer:
   - `wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh`
+
 - follow [instructions](https://conda.io/docs/user-guide/install/linux.html):
-  - launch it! `bash Miniconda3-latest-Linux-x86_64.sh`
+  - launch it! `bash Miniconda3-latest-Linux-x86_64.sh -f`
   - press "enter" until end of License terms
   - enter "yes" (to accept the License terms)
-  - enter a non-existing location for installation (for example: `/home/training/miniconda3/test/`)
+  - enter  a non-existing location for installation (you can keep the suggested one - for example: `/home/training/miniconda3/`)
+  - enter "yes" (to prepend the install location to PATH in the .bashrc)
+  - open a new terminal -> tadah! 
+  - check with: `which conda` 
+    - this should point to your installation location (following the example: `/home/training/miniconda3/bin`)
+    - if not, prepend the location to *EVERY* conda command here below! (e.g. `conda` -> `/home/training/miniconda3/bin/conda`)
+
 - setup the necessary [channels](https://bioconda.github.io/#set-up-channels):
   - `conda config --add channels defaults`
   - `conda config --add channels bioconda`
   - `conda config --add channels conda-forge`
-- ...and install your favourite PacBio[tool](https://github.com/PacificBiosciences/pbbioconda), in this specific case `blasr`: 
-  - `conda install blasr`
+
+- install your favourite PacBio[tool](https://github.com/PacificBiosciences/pbbioconda), in this specific case `bax2bam`: 
+  - `conda install bax2bam`
+    - enter "yes" (when asked to proceed to installation)
+  - check with: `which bax2bam` 
+    - this should point to your installation location (following the example: `/home/training/miniconda3/bin`)
+    - if not, prepend the location to *EVERY* conda command here below! (e.g. `bax2bam` -> `/home/training/miniconda3/bin/bax2bam`)
+
+To access usage and local documentation use flag `-h` (`bax2bam -h`). 
+
+### Extract data 
+
+From manual, this utility allows you to extract: 
+
+> bax2bam converts the legacy PacBio basecall format (bax.h5) into the BAM
+basecall format.
+
+extract subsections:
+
+> Output read types (mutually exclusive):
+    --subread           Output subreads (default)
+    --hqregion          Output HQ regions
+    --polymeraseread    Output full polymerase read
+    --ccs               Output CCS sequences (requires ccs.h5 input)
+
+and generate a fully-compatible PacBio bam file: 
+
+>  Pulse feature options:
+    Configure pulse features in the output BAM. Supported features include:
+        Pulse Feature:    BAM tag:  Default:
+        DeletionQV        dq        Y
+        DeletionTag       dt        Y
+        InsertionQV       iq        Y
+        IPD               ip        Y
+        PulseWidth        pw        Y*
+        MergeQV           mq        Y
+        SubstitutionQV    sq        Y
+        SubstitutionTag   st        N
+
+Usage: 
+
+`bax2bam <file_bax.h5> -o <bax2bam_prefix>`
+
+
+## OPTIONAL! Extraction(obsolete?): pls2fasta via blasr
+
+### Get data
+
+```
+# update bax.h5.gz to switch drive (3x) + 1 .bas.h5
+```
+
+### Get `pls2fasta`
+
+In some publications, you can still see `pls2fasta` as extraction method. This utility lays in the blasr/utils [github](https://github.com/PacificBiosciences/pbh5tools/issues/24). 
+
+This utility is not embedded in the current PacBio's bioconda [blasr](https://bioconda.github.io/recipes/blasr/README.html) package, but you can find it in:
+- older forks of [Blasr github](https://github.com/mchaisso/blasr/tree/8e69877f6d001b6937b117bdcdc8808c7237b181)
+- in older versions of Blasr in your cluster (if you're a [Vital-IT]( module add SequenceAnalysis/SequenceAlignment/blasr/5.3;) user)
+
+However, `pls2fasta` is especially useful for data which do not contain any referenced bas file in the run (newer versions of data delivery), if you just want the fasta/q out with no intermediate passage via bam format. 
 
 To access usage and local documentation use flag `-h`. From manual, this utility allows you to: 
 
@@ -92,7 +173,6 @@ Usage then is simply:
 ```
 pls2fasta <input.bax.h5> <output.fastq> -fastq
 ```
-
 
 ## You're done!
 
