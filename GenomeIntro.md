@@ -1,8 +1,6 @@
-# Genome assembly assessment
+# Introduction
 
-*Section: Genome assembly assessment [1/4].*
-
-## Introduction
+*Section: Genome assembly assessment [1/5].*
 
 We have assembled genome, now we would like to find out what is the quality of all the assemblies.
 
