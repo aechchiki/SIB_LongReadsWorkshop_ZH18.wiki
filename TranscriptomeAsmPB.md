@@ -37,6 +37,31 @@ cd $pacbio_rna
 wget https://drive.switch.ch/index.php/s/fhH7oLIQ95EGuPt/download -O pacbioIS_subset.tar.gz
 ```
 
+And here's an overview of the structure you get from a real run:
+
+```
+aechchik@frt:/scratch/beegfs/monthly/aechchik/isoforms/cDNA_1-2k_Isoseq$ find . *
+.
+./qc_report.pdf
+./Classify
+./Classify/aligned_flnc_reads_of_insert.bam
+./Classify/isoseq_primer_info.csv
+./Classify/classify_summary.txt
+./Classify/isoseq_nfl.fasta
+./Classify/isoseq_flnc.fasta
+./Classify/isoseq_draft.fasta
+./Cluster
+./Cluster/cluster_summary.txt
+./Cluster/polished_low_qv_consensus_isoforms.fastq
+./Cluster/polished_high_qv_consensus_isoforms.fastq
+./Cluster/isoseq_cluster_info.csv
+./Cluster/consensus_isoforms.fasta
+./Cluster/aligned_consensus_isoforms.bam
+./reads_of_insert.fastq
+```
+
+Can you tell from which IsoSeq stage did those files come from?
+
 # Next
 
 - [[ONT Transcriptome | TranscriptomeAsmONT]]
