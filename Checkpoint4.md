@@ -1,6 +1,5 @@
-# Transcriptome assembly
-
-## Checkpoint
+# Checkpoint: Long Reads Transcriptome 
+*Section: Long-reads Transcriptome [4/4].*
 
 ### PacBio IsoSeq pipeline
 
@@ -17,8 +16,8 @@
 
 # Next
 
--[[ Check on our Genome Assembly! | GenomeIntro ]]
+-[[ Check your Genome Assembly! | GenomeIntro ]]
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
