@@ -1,4 +1,5 @@
 # Transcriptome "Assembly"
+*Section: Long-reads Transcriptome [1/4].*
 
 ## Introduction
 
@@ -14,4 +15,4 @@ Here, we will give you an overview of the Iso-Seq method for PacBio RNA-seq data
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
