@@ -1,6 +1,5 @@
-# Transcriptome assessment
-
-## Checkpoint
+# Transcriptome assessment: Checkpoint
+*Section: Transcriptome assessment [4/4].*
 
 * What is the advantage of indexing the reference genome before running the alignment?
 * What is the difference between a splice-aware and a splice-unaware mapper? What is the advantage of the first?
