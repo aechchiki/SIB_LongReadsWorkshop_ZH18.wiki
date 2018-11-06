@@ -62,14 +62,19 @@ For future reference, you could also have extracted the subreads using `pls2fast
 
 You only need to: 
 - install `conda` [(3.7)](https://conda.io/miniconda.html):
-  - get the installer `wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh`
+  - get the installer:
+  - `wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh`
+- follow [instructions](https://conda.io/docs/user-guide/install/linux.html):
   - launch it! `bash Miniconda3-latest-Linux-x86_64.sh`
   - press "enter" until end of License terms
   - enter "yes" (to accept the License terms)
-  - enter a non-existing location for installation (for example: "/home/training/miniconda3/test/")
-- follow [instructions](https://conda.io/docs/user-guide/install/linux.html): ``
-- setup the necessary [channels](https://bioconda.github.io/#set-up-channels)
-- ...and install your favourite PacBio[tool](https://github.com/PacificBiosciences/pbbioconda), in this specific case `blasr`
+  - enter a non-existing location for installation (for example: `/home/training/miniconda3/test/`)
+- setup the necessary [channels](https://bioconda.github.io/#set-up-channels):
+  - `conda config --add channels defaults`
+  - `conda config --add channels bioconda`
+  - `conda config --add channels conda-forge`
+- ...and install your favourite PacBio[tool](https://github.com/PacificBiosciences/pbbioconda), in this specific case `blasr`: 
+  - `conda install blasr`
 
 To access usage and local documentation use flag `-h`. From manual, this utility allows you to: 
 
