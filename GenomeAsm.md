@@ -1,49 +1,82 @@
 # Genome Assembly
+*Section: Genome Assembly [2/5].*
 
-## Assembly
+## Data
 
-### Canu Assembly
-
-The goal is to assemble chromosome four of _D. melanogaster_ using raw PacBio reads and assembler `Canu`.
-
-### Canu
-
-`Canu` is currently one of leading assemblers, it was used for the assembly of [domestic goat genome](http://www.nature.com/ng/journal/v49/n4/full/ng.3802.html). Canu has very decent [documentation](http://canu.readthedocs.org/). For details of the method you can take a look on the [paper](http://genome.cshlp.org/content/27/5/722). Besides the classical OLC steps, Canu performs a error correction of reads before the assembly by aligning a subset of long reads to longest ~40x of the input data. Computation wise it is like one extra Overlap step.
-
-#### Data to assemble
-
-We have chosen to assemble only chromosome four, because it's small (~1.5M), but still got a structure of a eukaryotic chromosome. We have prepared for you long reads of chromosome four extracted in `.fastq` format. If you are interested how exactly we have done that, you can check [[details of getting chromosome four reads | details of getting chromosome four reads]]. Get sequencing reads
+We will practice assembly on *D. melanogaster* smallest chromosome (4). This was a choice driven by time constraints: size is small (~1.5M), but still conserving the structure of an eukaryotic chromosome. We have prepared for you long reads of chromosome four extracted in `.fastq` format: 
 
 ```
-mkdir -p ~/pacbio/dna
-wget -O ~/pacbio/dna/dmel_ch4_reads.fastq.gz ftp://ftpmrr.unil.ch/LongReadWorkshop/data/dmel_ch4_reads.fastq.gz
+# DNA long reads (PacBio)
+wget https://drive.switch.ch/index.php/s/3yei57kRvBzOOPK/download -O dmel_ch4_reads.fastq.gz
 ```
 
-#### Running of assembly
+## Genome assembly: Miniasm
 
-Choose the appropriate parameters to run Canu and run it. The assembly will take about an hour. You can use two cores (parameter `-maxThreads=2`) and you would like to disable cluster option, since we compute on a single Amazon server set off the option to compute on cluster `useGrid=false`. This specifications should be for your project discussed with a local computing guru. The parameters that are in square brackets `[]` are optional, symbol `|` stands for "or".
+[Miniasm](https://github.com/lh3/miniasm) is not a real OLC assembler. Is is actually performing only the layout (L) step. Consensus (C) step is just not computed and overlap (O) of reads is expected to be provided on input. The assembly does not require correction of reads, which is going to save a lot of time and resources, but it will cause a big nucleotide level errors of the resulting assembly. However, it comes very handy if you want to have a "quick-and-dirty" assembly to start playing on.
+
+We compute overlaps between reads using the companion program (mapper) `minimap2`, currently the fastest solution. [Minimap2](https://github.com/lh3/minimap2) is a mapper, it's able to map read to reference, therefore when we map reads to reads, we need to specify the reads twice. 
+
+Both Minimap and Miniasm are installed on the Docker. Check them out!
 
 ```
-usage:   canu [-correct | -trim | -assemble | -trim-assemble] \
-              [-s <assembly-specifications-file>] \
-               -p <assembly-prefix> \
-               -d <assembly-directory> \
-               genomeSize=<number>[g|m|k] \
-               -maxThreads=2 \
-               useGrid=false \
-              [other-options] \
-              <-pacbio-raw |
-               -pacbio-corrected |
-               -nanopore-raw |
-               -nanopore-corrected> read_file.fastq.gz
+minimap2 -h 
+miniasm -h
 ```
 
-A default `Canu` run produces usually high quality assembly, example of a command that was used for testing can be found [[ here | canu_command ]].
-However, there are still a lot of parameters that are possible to tweak. For example if we desire to assemble haplotypes separately of if we want to smash them together, we can alternate the error correction process.
+### Assembly
 
-There is a brilliant [section in documentation](http://canu.readthedocs.io/en/latest/faq.html#what-parameters-can-i-tweak) about parameter tweaking.
+First, we compute overlaps:
 
-The output directory contains will contain many files. The most interesting ones are:
+```
+minimap2 -x ava-pb <reads.fq.gz> <reads.fq.gz> | gzip -9 > <overlaps.paf.gz>
+```
+
+Then, we compute the string graph and its layout:
+
+```
+miniasm -f <reads.fq> <overlaps.paf.gz> > <contigs.gfa>
+```
+
+And finally convert the assembly graph to classical `fasta` with some awk magic:
+
+```
+awk '/^S/{print ">"$2"\n"$3}' <contigs.gfa> | fold > <contigs.fa>
+```
+
+### Backup!
+
+In case anything went wrong here, we provide the output of the steps of this assembly: 
+
+```
+# miniasm assembly backup
+wget https://drive.switch.ch/index.php/s/TiTZjzUgMZzRNYo/download -O miniasm.tar.gz
+```
+
+## Genome assembly: Canu 
+
+`Canu` is currently one of leading assemblers, it was notably used for the assembly of [domestic goat genome](http://www.nature.com/ng/journal/v49/n4/full/ng.3802.html). Canu has very decent [documentation](http://canu.readthedocs.org/), details on the method are explicited in the [paper](http://genome.cshlp.org/content/27/5/722). However, it's quite resource-hungry...
+
+Besides the classical OLC steps, Canu performs a error correction of reads before the assembly by aligning a subset of long reads to longest ~40x of the input data. Computation-wise it is like one extra Overlap step.
+
+### Assembly
+
+Choose the appropriate parameters to run Canu and run it. The assembly will take about an hour. You can use two cores (parameter `-maxThreads=2`) and you need to disable cluster option, since we compute on a single Amazon server set off the option to compute on cluster `useGrid=false`. 
+
+Canu is already installed locally, and as usual help can be displayed with option `-h`:
+
+```
+canu -h
+```
+
+Try this command: 
+
+```
+canu -p <canu_out> -d <canu_outdir> genomeSize=1.5m -maxThreads=2 useGrid=false -pacbio-raw dmel_ch4_reads.fastq.gz
+```
+
+There are still a lot of parameters that are possible to tweak (wink: `merylMemory; batMemory; batThreads; cormhapMemory; cormhapThreads`). For example if we desire to assemble haplotypes separately of if we want to smash them together, we can alternate the error correction process. There is a brilliant [section in documentation](http://canu.readthedocs.io/en/latest/faq.html#what-parameters-can-i-tweak) about parameter tweaking.
+
+When you succeed in finding the right combination, you'll end up with a rich output directory. The most interesting ones are:
 
 - `*.correctedReads.fasta.gz` : file containing the input sequences after correction, trim and split based on consensus evidence.
 - `*.trimmedReads.fastq` : file containing the sequences after correction and final trimming
@@ -51,42 +84,16 @@ The output directory contains will contain many files. The most interesting ones
 - `*.gfa` : file containing the assembly graph by Canu
 - `*.contigs.fasta` : file containing everything that could be assembled and is part of the primary assembly
 
-The basic stats of assembly can be read from reports generated by the assembler, or calculated using standard UNIX command line tools.
 
-### Miniasm Assembly
+### Backup!
 
-[Miniasm](add links) is not a real OLC assembler. Is is actually performing only the Layout (L) step. Consensus (C) step is just not computed and Overlap (O) of reads is expected to be provided on input.
-
-The assembly does not require correction of reads either, which is going to save a lot of time as well, but it will cause a big nucleotide level errors of the resulting assembly.
-
-Wo compute Overlaps between reads using program `minimap2`, currently the fastest solution. `minimap2` is a mapper, it's able to map read to reference, therefore when we map reads to reads, we need to specify the reads twice. The `-x ava-pb` are parameters recommended for computing overlaps between reads, for other options look at the [repository](add link), or [manuscript](add link).
+In case anything went wrong here, we provide the output of the steps of this assembly: 
 
 ```
-minimap2 -x ava-pb <reads.fq.gz> <reads.fq.gz> | gzip -9 > <overlaps.paf.gz>
+# canu assembly backup
+
 ```
 
-Now we got computed overlaps between reads (`.paf` file), therefore we can compute the string graph and it's Layout using `miniasm`
-
-```bash
-miniasm -f <reads.fq> <overlaps.paf.gz> > <contigs.gfa>
-```
-
-and finally convert the assembly graph (`.gfa` file) to classical `fasta` format using basic unix utilities
-
-```bash
-## convert .gfa to .fasta
-awk '/^S/{print ">"$2"\n"$3}' <contigs.gfa> | fold > <contigs.fa>
-```
-
-❟ How many contigs there are? What is the genome size? Is it better or worse then `Canu`? There is no report produced by the assembler, you are alone with UNIX tool.
-
-#### Consensus using Racon
-
-[Racon](https://github.com/isovic/racon) is a fast, stand alone module for computing consensus step of genome assembly. This module was build with OL steps expected to be computed by `Minimap` and `Miniasm` respectively. Using this three programs approaches very closely in quality the state of art assembly methods, but the computational speed in several orders of magnitude faster.
-
-In this tutorial we do not cover Racon, however, this might be the solution for enormous plant genomes, or project where a huge amount of genomes are sequenced.
-
-There are sudo privileges on the accounts you have, the installation should be pretty straightforward, if you really want, you can try to install [Racon](https://github.com/isovic/racon) and run it.
 
 # Next
 
@@ -95,4 +102,4 @@ There are sudo privileges on the accounts you have, the installation should be p
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
