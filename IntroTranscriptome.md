@@ -10,7 +10,7 @@ Here, we will give you an overview of the Iso-Seq method for PacBio RNA-seq data
 
 # Next
 
-- [[Genome Assembly | TranscriptomeAsmPB]]
+- [[Transcriptome Assembly | TranscriptomeAsmPB]]
 
 # Back
 
