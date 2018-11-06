@@ -1,6 +1,6 @@
 # Alignment
 
-*Section: Transcriptome assessment [2/5].*
+*Section: Transcriptome assessment [2/4].*
 
 We will use [GMAP](http://research-pub.gene.com/gmap/) as splice-aware aligner suitable for long reads to align the experimental datasets to the reference genome. A splice-aware aligner allows to see the positions to the reference genome directly by mapping RNA-seq reads to the reference genome, not only the transcriptome. This allows to, for example, detect new isoforms other than the annotated (constituting the transcriptome).
 
