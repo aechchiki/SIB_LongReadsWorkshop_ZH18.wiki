@@ -1,4 +1,5 @@
 # Genome Assembly: Checkpoint
+*Section: Genome Assembly [5/5].*
 
 - how to choose the suitable genome assembler?
 - what are three phases of OLC assembly?
