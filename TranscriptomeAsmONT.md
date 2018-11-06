@@ -1,4 +1,6 @@
-# Transcriptome "Assembly"
+# ONT Transcriptome
+
+*Section: Long-reads Transcriptome [3/4].*
 
 ## MinION: no IsoSeq
 
@@ -10,11 +12,11 @@ If you are interested in aspects of error correction, we suggest you to take a l
 
 ## Actually... you have the isoforms already!
 
-How to get the corrected ones? We'll let you think a little bit... :)
+How to get the consensus ones? We'll let you think a little bit... :)
 
 ## Non-hybrid correction
 
-NOTE: this is *NOT* advised if your dataset contains data from genes with multiple transcript isoforms.
+NOTE: this is *NOT* advised if your dataset contains data from genes with multiple transcript isoforms. We will do it anyway on our subset, just to try it for real.
 
 To get started with reads correction, we can use the data you previously extracted. If you had any troubles with extraction, do not worry - we provide a backup:
 
@@ -38,7 +40,9 @@ canu -correct -p correct -d . genomeSize=61000000 -nanopore-raw <poretools_out>.
 discarded for the correction - suggested as parameter to avoid program crash as suggested in log, might not be essential for the subset
 ```
 
-In case you had any trouble with the error correction step, don't panic - we provide a backup:
+### Backup
+
+In case correction went wrong, here is a backup:
 
 ```
 wget https://drive.switch.ch/index.php/s/15CrVZKlo2ZOHaN/download -O corrected.fasta.gz
@@ -47,8 +51,8 @@ wget https://drive.switch.ch/index.php/s/15CrVZKlo2ZOHaN/download -O corrected.f
 
 # Next
 
-- [[Checkpoint: transcriptome "assembly" |Checkpoint4]]
+- [[Checkpoint:  transcriptome "assembly" |Checkpoint4]]
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
