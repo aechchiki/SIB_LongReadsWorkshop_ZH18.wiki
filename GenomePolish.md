@@ -1,22 +1,85 @@
-# Genome Assembly
+# Polishing
+*Section: Genome Assembly [4/5].*
 
-## Polishing
+Thought you were done once you had your genome in fasta format? Nope! 
 
-The actual sequence of genome assembly is still not perfect, the calculation of consensus is limited by the quality scores of each base, however the signal is more complex than that.
+## Why need polishing?
 
-Both PacBio and MinION have tools that exploit detailed information stored in raw sequencing data. The MinION consensus program is called [Nanopolish](https://github.com/jts/nanopolish) and the consensus programs for PacBio are called `quiver` (for RSII) and `arrow` (for Sequel), delivered together in a package called [GenomicConsensus](https://github.com/PacificBiosciences/GenomicConsensus).
+We still have a rather high error rate (of > 10% with Miniasm) which we need to correct for (this rate is much lower with Canu <1% - but it still benefits from polishing). In the real world, polishing (= consensus) might be the (only?) solution for enormous plant genomes, or project where a huge amount of genomes are sequenced. 
 
-Note that polishing is suited only for haploid sequences, here is a quote from GenomicConsensus FAQ :
+The actual sequence of genome assembly is not perfect, the calculation of consensus is limited by the quality scores of each base, however the signal is more complex than that. Both PacBio and MinION have tools that exploit detailed information stored in raw sequencing data. 
 
-"At present, quiver/arrow assume a haploid sample, and the behavior of on sample mixtures or diploid/polyploid samples is undefined."
+The MinION consensus program is called [Nanopolish](https://github.com/jts/nanopolish) and the consensus programs for PacBio are called `quiver` (for RSII) and `arrow` (for Sequel), delivered together in a package called [GenomicConsensus](https://github.com/PacificBiosciences/GenomicConsensus). Note that polishing is suited only for haploid sequences, here is a quote from GenomicConsensus FAQ : "At present, quiver/arrow assume a haploid sample, and the behavior of on sample mixtures or diploid/polyploid samples is undefined."
 
-## Future reference
-
-If ever you'll need to proceed to polishing yourself, we suggest you to take a look [here](https://github.com/aechchiki/SIB_LongReadsAsmWorkshop_Lausanne18/wiki/polish_main), where we explored, in the context of a genome assembly tutorial, three of the main polishing software:
+If ever you'll need to proceed to polishing yourself, we suggest you to take a look [here](https://github.com/aechchiki/SIB_LongReadsAsmWorkshop_Lausanne18/wiki/polish_main), where we explored (in the context of a 2-day tutorial on genome assembly alone), three of the main polishing software:
 
 - non-specific: Racon
 - PacBio-specific: Quiver
 - Nanopore-specific: Nanopolish
+
+You can try it out with our "subset" data, but for us it will not make a huge difference.
+
+## OPTIONAL Consensus: Racon
+
+[Racon](https://github.com/isovic/racon) is a fast, standalone module (and platform-agnostic!) for computing consensus step of genome assembly for assemblers that don't do that (e.g. Miniasm!). Assuming no compilation issues (pretty optimistic huh!), getting a polished sequence with Racon is pretty straightforward. 
+
+### Reminder: data
+
+You'll need three files to run Racon:
+1) the reads 
+2) the assembly (generated with whatever software, e.g. Miniasm or Canu)
+3) the mapped reads to the assembly (e.g. generated with Minimap2)
+
+```
+# miniasm assembly backup
+wget https://drive.switch.ch/index.php/s/TiTZjzUgMZzRNYo/download -O miniasm.tar.gz
+# dna reads
+wget https://drive.switch.ch/index.php/s/3yei57kRvBzOOPK/download -O dmel_ch4_reads.fastq.gz
+```
+
+With this backup, you can generate the alignment yourself (reminder: minimap2!)
+
+```
+minimap2 -ax map-pb <contigs.fa> <reads.fastq.gz> > <mapped_reads.sam>
+```
+
+### Install Racon
+
+Get Racon & install from [Github](https://github.com/isovic/racon):
+
+```
+git clone --recursive https://github.com/isovic/racon.git racon
+cd racon
+mkdir build
+cd build
+cmake -DCMAKE_BUILD_TYPE=Release ..
+make
+```
+
+Test your installation with: 
+
+```
+racon -h
+```
+
+### Polish
+
+Assuming everything went smoothly:
+
+```
+racon <reads.fastq.gz> <mapped_reads.sam> <contigs.fa> > <polished_racon.fasta>
+```
+
+Yes, as easy as this!
+
+### Backup
+
+In case anything went wrong, here we provide polishing backup:
+
+```
+# racon, pb RNA reads
+wget https://drive.switch.ch/index.php/s/uo0c5HQLaMtV32W/download -O racon.fasta.gz
+```
 
 # Next
 
@@ -25,4 +88,4 @@ If ever you'll need to proceed to polishing yourself, we suggest you to take a l
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
