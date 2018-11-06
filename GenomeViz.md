@@ -22,7 +22,7 @@ And related statistics:
 
 # Next
 
-- [[Genome Consensus & Polishing | GenomePolish]]
+- [[Genome Polishing | GenomePolish]]
 
 
 # Back
