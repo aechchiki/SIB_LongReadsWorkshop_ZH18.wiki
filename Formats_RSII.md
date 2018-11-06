@@ -61,8 +61,13 @@ python bash5tools.py --outFilePref <ccs_prefix> --outType fastq --readType CCS -
 For future reference, you could also have extracted the subreads using `pls2fasta` utility embedded in PacBio's bioconda [blasr](https://bioconda.github.io/recipes/blasr/README.html) package. This is especially useful for data which do not contain any referenced bas file in the run (newer versions of data delivery).
 
 You only need to: 
-- install `conda` [(3.7)](https://conda.io/miniconda.html)
-- follow [instructions](https://conda.io/docs/user-guide/install/linux.html) 
+- install `conda` [(3.7)](https://conda.io/miniconda.html):
+  - get the installer `wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh`
+  - launch it! `bash Miniconda3-latest-Linux-x86_64.sh`
+  - press "enter" until end of License terms
+  - enter "yes" (to accept the License terms)
+  - enter a non-existing location for installation (for example: "/home/training/miniconda3/test/")
+- follow [instructions](https://conda.io/docs/user-guide/install/linux.html): ``
 - setup the necessary [channels](https://bioconda.github.io/#set-up-channels)
 - ...and install your favourite PacBio[tool](https://github.com/PacificBiosciences/pbbioconda), in this specific case `blasr`
 
