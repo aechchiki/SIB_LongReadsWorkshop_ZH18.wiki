@@ -1,4 +1,5 @@
 # Checkpoint 2: Read extraction
+*Section: Data [5/5].*
 
 - what is extraction and why do we need to do that?
 - why can't we simply use multi-purpose base quality programs (e.g. FastQC) for long-reads quality check?
