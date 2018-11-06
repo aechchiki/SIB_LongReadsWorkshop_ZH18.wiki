@@ -51,7 +51,7 @@ wget https://drive.switch.ch/index.php/s/15CrVZKlo2ZOHaN/download -O corrected.f
 
 # Next
 
-- [[Checkpoint:  transcriptome "assembly" |Checkpoint4]]
+- [[Checkpoint: Long Reads Transcriptome |Checkpoint4]]
 
 # Back
 
