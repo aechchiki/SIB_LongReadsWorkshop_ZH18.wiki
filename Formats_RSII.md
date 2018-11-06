@@ -178,7 +178,7 @@ pls2fasta <input.bax.h5> <output.fastq> -fastq
 
 Cool, now your data are "usable" for most software. 
 
-In case you didn't have time to try, or anything went wrong, we provide a backup of PacBio subreads:
+In case you didn't have time to try, or anything went wrong, we provide a backup of PacBio subreads and CCS reads:
 
 ```
 # extracted fastq
