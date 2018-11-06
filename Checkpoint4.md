@@ -16,7 +16,7 @@
 
 # Next
 
--[[ Check your Genome Assembly! | GenomeIntro ]]
+- [[Check your Genome Assembly! | GenomeIntro ]]
 
 # Back
 
