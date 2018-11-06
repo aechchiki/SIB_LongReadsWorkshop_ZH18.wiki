@@ -25,7 +25,7 @@ For a given movie (1 flowcell) in the run:
 [TXT] m141129_125831_42161_c100698142550000001823143403261592_s1_p0.metadata.xml  2014-11-29 13:14  4.0K
 ```
 
-! Practical note: if you don't want/can't to dive in the "Optional" part(s), you can directly jump at the end of this page and get the fastq reads you need for later on. If you want to continue, be aware that we will practice extraction on RNA sequencing data (RSII). 
+! Practical note: if you don't want/can't to dive in the "Optional" part(s), you can directly jump at the [end of this page](https://github.com/aechchiki/SIB_LongReadsWorkshop_ZH18/wiki/Formats_RSII#youre-done) and get the fastq reads you need for later on. If you want to continue, be aware that we will practice extraction on RNA sequencing data (RSII). 
 
 The following steps are **NOT** compulsory, because they will take some time, especially for data download. Also, sorry but `.h5` PacBio data won't be possible to be subset, nor rename (since the bax/bas files are linked to each other), thus you'll get a "real life" experience here ;) 
 
