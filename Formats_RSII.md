@@ -37,7 +37,10 @@ You are very welcome to try extraction if you have time or just curious (or let 
 ### Get data
 
 ```
-# update bax.h5.gz to switch drive (3x) + 1 .bas.h5
+wget https://drive.switch.ch/index.php/s/uurG2IlbzgqgBeH/download -O m160615_134828_42182_c101000182550000001823232709161602_s1_p0.1.bax.h5.gz
+wget https://drive.switch.ch/index.php/s/0PtGcftWhosEUam/download -O m160615_134828_42182_c101000182550000001823232709161602_s1_p0.2.bax.h5.gz
+wget https://drive.switch.ch/index.php/s/LHy0dsz7YPQMRLt/download -O m160615_134828_42182_c101000182550000001823232709161602_s1_p0.3.bax.h5.gz
+wget https://drive.switch.ch/index.php/s/NOvA8JPvPPcZSHe/download -O m160615_134828_42182_c101000182550000001823232709161602_s1_p0.bas.h5.gz
 ```
 
 ### Extract data 
@@ -66,11 +69,7 @@ python bash5tools.py --outFilePref <ccs_prefix> --outType fastq --readType CCS -
 
 A workaround when you have those *.bax files is to convert them to bam, then fasta/q. This is very easily done using PacBio's bioconda packages. You'll learn more about PacBio's BAM in the [[next section | Formats_Sequel]] 
 
-### Get data
-
-```
-# update bax.h5.gz to switch drive (3x) + 1 .bas.h5
-```
+### Same data as above!
 
 ### Bioconda recipe: bax2bam
 
@@ -141,11 +140,7 @@ Usage:
 
 ## OPTIONAL! Extraction(obsolete?): pls2fasta via blasr
 
-### Get data
-
-```
-# update bax.h5.gz to switch drive (3x) + 1 .bas.h5
-```
+### Same data as above!
 
 ### Get pls2fasta
 
