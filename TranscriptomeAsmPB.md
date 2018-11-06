@@ -1,6 +1,6 @@
-# Transcriptome "Assembly"
+# PacBio: IsoSeq
 
-## PacBio: IsoSeq
+*Section: Long-reads Transcriptome [2/4].*
 
 The Iso-Seq pipeline is a method to get a high-confidence transcriptome from PacBio RNA-seq data. Here, we will just give you a flavor on how data from Iso-Seq look like, and describe the workflow we went through to get the data you'll be working with.
 
@@ -39,8 +39,8 @@ wget https://drive.switch.ch/index.php/s/fhH7oLIQ95EGuPt/download -O pacbioIS_su
 
 # Next
 
-- [[Transcriptome - ONT| TranscriptomeAsmONT]]
+- [[ONT Transcriptome | TranscriptomeAsmONT]]
 
 # Back
 
-Go back to [[ Table of content | Home#table-of-content ]]
+- [[ Table of content | Home#table-of-content ]]
