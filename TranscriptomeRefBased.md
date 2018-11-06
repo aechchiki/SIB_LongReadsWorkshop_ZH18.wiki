@@ -1,5 +1,5 @@
 # Compare to reference annotation
-*Section: Transcriptome assessment [3/5].*
+*Section: Transcriptome assessment [3/4].*
 
 We will use [Cuffcompare](http://cole-trapnell-lab.github.io/cufflinks/cuffcompare/) to compare our set of experimental transcripts to the reference annotation. This is one software among others to compare transcript annotation files. Other possibilities include: [PASA pipeline (Program to Assemble Spliced Alignments)](https://pasapipeline.github.io/) and [TACO (Multi-sample transcriptome assembly from RNA-Seq)](http://tacorna.github.io/).
 
