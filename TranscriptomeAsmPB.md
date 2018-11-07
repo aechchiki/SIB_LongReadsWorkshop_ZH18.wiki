@@ -33,7 +33,6 @@ Here's an overview of it:
 So, let's take a look of how a set of high-quality isoforms from PacBio looks like. We generated for you a subset of the file we got from the Iso-Seq:
 
 ```
-cd $pacbio_rna
 wget https://drive.switch.ch/index.php/s/fhH7oLIQ95EGuPt/download -O pacbioIS_subset.tar.gz
 ```
 
