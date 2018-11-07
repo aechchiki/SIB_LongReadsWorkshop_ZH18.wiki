@@ -11,14 +11,27 @@ Warning! There are a few dependencies which are described in `.txt` files within
 
 ## Visualisation
 
-Here is the output of Bandage for our assembly using Miniasm:
+### Graph
+
+For Miniasm: 
 
 ![Visualization example](https://github.com/aechchiki/SIB_LongReadsWorkshop_ZH18/blob/master/images/miniasm1.png)
 
-And related statistics:
+For Canu: 
+
+![Visualization example](https://github.com/aechchiki/SIB_LongReadsWorkshop_ZH18/blob/master/images/canu1.png)
+
+### Related statistics
+
+For Miniasm: 
 
 ![Visualization example](https://github.com/aechchiki/SIB_LongReadsWorkshop_ZH18/blob/master/images/miniasm2.png)
 
+and Canu:
+
+![Visualization example](https://github.com/aechchiki/SIB_LongReadsWorkshop_ZH18/blob/master/images/canu2.png)
+
+How do they compare?
 
 # Next
 
