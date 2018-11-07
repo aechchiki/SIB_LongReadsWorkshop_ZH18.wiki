@@ -61,6 +61,12 @@ aechchik@frt:/scratch/beegfs/monthly/aechchik/isoforms/cDNA_1-2k_Isoseq$ find . 
 
 Can you tell from which IsoSeq stage did those files come from?
 
+## Well, yes. Actually that's it!
+
+At this stage, we can't do better than consider as "transcriptome" the content of the `./Cluster/polished_high_qv_consensus_isoforms.fastq` file. Many methods are being developed alongside this main PacBio product, but they are mostly niche-specific (metagenomics, ). 
+
+This is still the best (and unique) way to get the best transcriptome-wide long-read dataset so far!
+
 # Next
 
 - [[ONT Transcriptome | TranscriptomeAsmONT]]
