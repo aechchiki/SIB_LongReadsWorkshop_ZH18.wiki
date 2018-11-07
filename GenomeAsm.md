@@ -76,7 +76,21 @@ canu -p <canu_out> -d <canu_outdir> genomeSize=1.5m -maxThreads=2 useGrid=false 
 
 There are still a lot of parameters that are possible to tweak (wink wink: `merylMemory; batMemory; batThreads; cormhapMemory; cormhapThreads`). For example if we desire to assemble haplotypes separately of if we want to smash them together, we can alternate the error correction process. There is a brilliant [section in documentation](http://canu.readthedocs.io/en/latest/faq.html#what-parameters-can-i-tweak) about parameter tweaking.
 
-When you succeed in finding the right combination, you'll end up with a rich output directory. The most interesting ones are:
+When you succeed in finding the right combination, you'll end up with a rich output directory. For example: 
+
+```
+aechchik@dee-serv03:/scratch/beegfs/monthly/aechchik/test_canu18$ ls -h canu_outdir2/
+canu-logs                           canu_out2.gkpStore.err           canu_out2.unitigs.layout
+canu_out2.contigs.fasta             canu_out2.gkpStore.gkp           canu_out2.unitigs.layout.readToTig
+canu_out2.contigs.gfa               canu_out2.report                 canu_out2.unitigs.layout.tigInfo
+canu_out2.contigs.layout            canu_out2.trimmedReads.fasta.gz  canu-scripts
+canu_out2.contigs.layout.readToTig  canu_out2.unassembled.fasta      correction
+canu_out2.contigs.layout.tigInfo    canu_out2.unitigs.bed            trimming
+canu_out2.correctedReads.fasta.gz   canu_out2.unitigs.fasta          unitigging
+canu_out2.gkpStore                  canu_out2.unitigs.gfa
+```
+
+The most interesting files are:
 
 - `*.correctedReads.fasta.gz` : file containing the input sequences after correction, trim and split based on consensus evidence.
 - `*.trimmedReads.fastq` : file containing the sequences after correction and final trimming
@@ -91,9 +105,8 @@ In case anything went wrong here, we provide the output of the steps of this ass
 
 ```
 # canu assembly backup
-
+wget https://drive.switch.ch/index.php/s/6yhvPsyAQQ52qH8/download -O canu.tar.gz
 ```
-
 
 # Next
 
