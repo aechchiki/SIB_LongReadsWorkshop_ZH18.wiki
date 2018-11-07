@@ -1,6 +1,8 @@
 # Visualisation of the assembly graph
 *Section: Genome Assembly [3/5].*
 
+This section could already be part of the "Genome assessment" :)
+
 ## Bandage
 
 Both Canu and Miniasm generate genome assembly graphs in `.gfa` format which you can visualize e.g. with [Bandage](https://github.com/rrwick/Bandage/wiki). 
