@@ -86,7 +86,7 @@ wget https://drive.switch.ch/index.php/s/LzXCP94TanTXaF0/download -O PBbam_subse
 
 # Next
 
-- [[Reads: Quality check | Quality check]]
+- [[Reads: Quality check | Quality]]
 
 # Back
 
