@@ -81,6 +81,55 @@ In case anything went wrong, here we provide polishing backup:
 wget https://drive.switch.ch/index.php/s/uo0c5HQLaMtV32W/download -O racon.fasta.gz
 ```
 
+## But where is my assembly graph?
+
+How does the polished version compare to the original assembly?
+
+Racon does *not* provide (yet) a gfa output, that you could visualize with bandage (and visually compare to the draft assembly). However, we can do that with a little awk magic and the seqtk toolkit).  
+
+```
+# get & compile seqtk
+git clone https://github.com/lh3/seqtk.git
+cd seqtk; make
+
+# convert fasta (from racon) to gfa, using the draft assembly (gfa) as guide
+seqtk seq <racon.fasta> | gawk -vOFS='\t' 'ARGIND == 1 { id = substr($1, 2); getline; x[id] = $1; next } $1 == "S" && x[$2] { $3 = x[$2] } 1' - <contigs.gfa> > <racon.gfa>
+```
+
+### Backup
+
+In case anything went wrong, or didn't have time to convert, here is your gfa file from racon:
+
+```
+wget https://drive.switch.ch/index.php/s/eDDymAa4ce4atSw/download -O racon.gfa.gz
+```
+
+That you can unzip and import to bandage. 
+
+## Did it improve the assembly?
+
+### Graphs
+
+Miniasm output: 
+
+![Visualization example](https://github.com/aechchiki/SIB_LongReadsWorkshop_ZH18/blob/master/images/miniasm1.png)
+
+Racon post-Miniasm:
+
+![Visualization example](https://github.com/aechchiki/SIB_LongReadsWorkshop_ZH18/blob/master/images/racongfa1.png)
+
+### Stats
+
+For Miniasm: 
+
+![Visualization example](https://github.com/aechchiki/SIB_LongReadsWorkshop_ZH18/blob/master/images/miniasm2.png)
+
+Racon post-Miniasm:
+
+![Visualization example](https://github.com/aechchiki/SIB_LongReadsWorkshop_ZH18/blob/master/images/racongfa2.png)
+
+
+
 # Next
 
 - [[Chechpoint 3: Genome Assembly | Checkpoint3]]
