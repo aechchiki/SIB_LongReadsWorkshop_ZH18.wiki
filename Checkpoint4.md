@@ -12,6 +12,7 @@
 ### MinION 2D
 
 * What's the difference between the hybrid and denovo error correction?
+* in which cases would you NOT correct your RNA reads?
 * Can you explain what happens in the correction piepline of Canu? [Hint](https://www.biorxiv.org/content/early/2017/01/04/071282.full.pdf).
 
 # Next
