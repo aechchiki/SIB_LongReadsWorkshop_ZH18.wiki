@@ -2,7 +2,8 @@
 
 *Section: Genome assembly assessment [1/5].*
 
-We have assembled genome, now we would like to find out what is the quality of all the assemblies.
+We have assembled genome, visualized the graph, polished it. 
+Now we would like to find out what is the (quantitative) quality of the assemblies.
 
 If high quality reference exists, it allows a direct comparison of discrepancies between the assembly and reference. However, not all of us are that lucky to have one.
 
