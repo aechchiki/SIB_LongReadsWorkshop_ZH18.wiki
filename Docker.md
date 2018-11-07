@@ -32,10 +32,11 @@ You need to download, install and access such Docker image, through simple steps
   - in a separate browser tab (this will be the place you will use to visually explore files): 
     - connect to `localhost:8000` 
 
+Note: you have sudo privileges on this machine!
+
 ## Learn more about Docker
 
 Whenever you have time - not now ;) - check Walid's tutorial about how to make [Reproducible research using Docker](https://www.bc2.ch/2017/program/tutorials/t5/).
-
 
 # Next
 
