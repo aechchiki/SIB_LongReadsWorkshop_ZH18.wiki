@@ -42,7 +42,7 @@ So we can then align them all to the reference and see how they compare.
 
 Note: ignore warnings concerning "no paths found". This was reported in an [issue](https://github.com/christopher-vollmers/Mandalorion/issues/1) and actually means that the read is of "too low quality" to be taken into account. Just let it go.
 
-## Backup
+### Backup
 
 In case you had any issues computing the previous steps, we provide an archive with the output of the 3 alignments:
 
@@ -50,6 +50,68 @@ In case you had any issues computing the previous steps, we provide an archive w
 wget https://drive.switch.ch/index.php/s/FAOUQXBoztH2tDP/download -O gff3.tar.gz
 ```
 
+## Minimap2: splice mode
+
+Fro visualization in IGV, we also need an alignment file. We can quickly generate one (actually, three!) with minimap2: 
+
+```
+minimap2 -ax splice <ref.fa> <rna-reads.fa> > <file.sam> 
+```
+
+You will then need `samtools` for conversion to bam, indexing and eventually get some stats:
+
+### Samtools
+
+Get & install samtools
+
+```
+wget https://github.com/samtools/samtools/releases/download/1.9/samtools-1.9.tar.bz2 
+tar jxf samtools-1.9.tar.bz2 
+cd samtools-1.9
+./configure --prefix=</path/to/location> # e.g /home/training
+make; sudo make install
+```
+
+You'll find utilities in the install location, e.g. `/home/training/samtools-1.9`. 
+
+Don't forget, as usual, to pre-pend this path (or export to path!) for the further commands.
+
+Convert to bam:
+
+```
+samtools view -Sb  <file.sam>  >  <file.bam>
+```
+
+Sort bam file:
+
+```
+samtools sort -T . -o <file.sorted.bam> <file.bam> 
+```
+
+And generate an index on the sorted bam file:
+
+```
+samtools index <file.sorted.bam>
+```
+
+### Backup 
+
+If you need to save some time or just need a backup, here are an archive containing the bam and indexes to be imported in IGV:
+
+```
+wget https://drive.switch.ch/index.php/s/4fOFYJg7VggeqmD/download -O bam.tar.gz 
+```
+
+## IGV for visualization
+
+You can also visualize your *aligned* data with [IGV](http://software.broadinstitute.org/software/igv/). This is especially meaningful if you have high-coverage of a gene/fragment on interest and you want to explore. 
+
+You'll have to:
+- [download](http://software.broadinstitute.org/software/igv/download) the executable suitable for your machine
+- import an indexed and sorted alignment file (you got backup!) 
+- the corresponding gene of interest (known fasta and annotation)
+
+How do they look like?
 
 # Next
 
