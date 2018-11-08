@@ -47,8 +47,9 @@ Note: ignore warnings concerning "no paths found". This was reported in an [issu
 In case you had any issues computing the previous steps, we provide an archive with the output of the 3 alignments:
 
 ```
-wget https://drive.switch.ch/index.php/s/L9KIT9ZSImmze0b/download -O gmap_out.tar.gz
+wget https://drive.switch.ch/index.php/s/FAOUQXBoztH2tDP/download -O gff3.tar.gz
 ```
+
 
 # Next
 
