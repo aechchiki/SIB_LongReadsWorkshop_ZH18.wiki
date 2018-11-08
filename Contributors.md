@@ -4,8 +4,6 @@
 
 * Docker: [Walid Gharib](http://www.sib.swiss/people/Walid.Gharib) (University of Bern & SIB)
 
-* Organisation: [Patricia Palagi](http://www.sib.swiss/people/Patricia.Palagi) (SIB)
-
 
 # Next
 
