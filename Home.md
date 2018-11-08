@@ -48,7 +48,7 @@ Welcome to the "wiki"-practicals of "Bioinformatics of Long Read Sequencing", ed
 
 * Transcriptome assessment
   * [[Introduction|TranscriptomeIntro]]
-  * [[Alignmetn |TranscriptomeAln]]
+  * [[Alignment |TranscriptomeAln]]
   * [[Reference-based methods|TranscriptomeRefBased]]
   * [[Checkpoint|Checkpoint6]]
 
