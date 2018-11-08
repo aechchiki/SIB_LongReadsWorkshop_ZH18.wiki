@@ -40,6 +40,8 @@ You may repeat the mapping (no need to repeat the indexing!) for fasta/q files o
 
 So we can then align them all to the reference and see how they compare.
 
+Note: ignore warnings concerning "no paths found". This was reported in an [issue](https://github.com/christopher-vollmers/Mandalorion/issues/1) and actually means that the read is of "too low quality" to be taken into account. Just let it go.
+
 # Next
 
 - [[Compare to reference | TranscriptomeRefBased]]
