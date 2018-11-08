@@ -62,7 +62,7 @@ bash5tools.py --outFilePrefix <subreads_prefix> --outType fastq --readType subre
 
 To extract only the CCS reads: 
 ```
-bash5tools.py --outFilePref <ccs_prefix> --outType fastq --readType CCS --minLength 100 <input.bas.h5>
+bash5tools.py --outFilePref <ccs_prefix> --outType fastq --readType ccs --minLength 100 <input.bas.h5>
 ```
 
 ## OPTIONAL! Extraction: bax2bam (via PacBio bioconda)
