@@ -109,7 +109,7 @@ You can also visualize your *aligned* data with [IGV](http://software.broadinsti
 You'll have to:
 - [download](http://software.broadinstitute.org/software/igv/download) the executable suitable for your machine
 - import an indexed and sorted alignment file (you got backup!) 
-- the corresponding gene of interest (known fasta and annotation)
+- the corresponding gene of interest (known fasta, index and annotation)
 
 How do they look like?
 
