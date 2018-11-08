@@ -78,7 +78,9 @@ wget https://drive.switch.ch/index.php/s/TiTZjzUgMZzRNYo/download -O miniasm.tar
 wget https://drive.switch.ch/index.php/s/3yei57kRvBzOOPK/download -O dmel_ch4_reads.fastq.gz
 ```
 
-With this backup, you can generate the alignment yourself:
+With this backup (or the files you generate!), build first the alignment file:
+
+(rem: `minimap2` is installed already! `minimap2 -h` if any help is required)
 
 ```
 minimap2 -ax map-pb <contigs.fa> <reads.fastq.gz> > <mapped_reads.sam>
