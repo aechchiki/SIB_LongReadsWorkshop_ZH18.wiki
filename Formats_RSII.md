@@ -45,7 +45,7 @@ wget https://drive.switch.ch/index.php/s/NOvA8JPvPPcZSHe/download -O m160615_134
 
 ### Extract data 
 
-First, extract the data from the zipped format. 
+First, extract the data from the zipped format (reminder: `gzip -d`).
 
 We will use a tool in [pbh5tools](https://github.com/PacificBiosciences/pbh5tools) for extraction. This is a set of python scripts to extract fasta/q from h5 reads. Usage is detailed in the [documentation](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst). For extraction, we will need [`bash5tools.py`](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst#tool-bash5toolspy) utility.
 
