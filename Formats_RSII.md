@@ -32,7 +32,7 @@ The following steps are **NOT** compulsory, because they will take some time, es
 You are very welcome to try extraction if you have time or just curious (or let this go during a break), especially the Bioconda part, very fashionable lately. 
 
 
-## OPTIONAL!  Extraction: pbh5tools
+## Extraction: pbh5tools
 
 ### Get data
 
@@ -65,7 +65,7 @@ To extract only the CCS reads:
 bash5tools.py --outFilePref <ccs_prefix> --outType fastq --readType ccs --minLength 100 <input.bas.h5>
 ```
 
-## OPTIONAL! Extraction: bax2bam (via PacBio bioconda)
+## Extraction: bax2bam (via PacBio bioconda)
 
 A workaround when you have those *.bax files is to convert them to bam, then fasta/q. This is very easily done using PacBio's bioconda packages. You'll learn more about PacBio's BAM in the [[next section | Formats_Sequel]] 
 
@@ -138,7 +138,7 @@ Usage:
 `bax2bam <file_bax.h5> -o <bax2bam_prefix>`
 
 
-## OPTIONAL! Extraction(obsolete?): pls2fasta via blasr
+## Extraction(obsolete?): pls2fasta via blasr
 
 ### Same data as above!
 
