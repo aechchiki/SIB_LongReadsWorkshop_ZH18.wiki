@@ -6,13 +6,17 @@ We will use [GMAP](http://research-pub.gene.com/gmap/) as splice-aware aligner s
 
 The reason why we chose this aligner are mainly two: (1) GMAP appears to be one of the best according to our [benchmark work](https://www.biorxiv.org/content/early/2017/04/11/126656) taking as parameters the accuracy and the speed, and (2) allows to directly save the output in GFF format, which is very handy for comparison to the reference annotation (next section).
 
-First, we need to download the reference genome from Ensembl (you can also use the assembly you built in the genome assembly part):
+## Get the reference 
+
+First, we need to download the reference genome from Ensembl. Alternatively, you can also use the assembly you built in the genome assembly part :)
 
 ```
 wget ftp://ftp.ensemblgenomes.org/pub/metazoa/release-36/fasta/drosophila_melanogaster/dna/Drosophila_melanogaster.BDGP6.dna.chromosome.4.fa.gz
 gunzip -d Drosophila_melanogaster.BDGP6.dna.chromosome.4.fa.gz
 mv Drosophila_melanogaster.BDGP6.dna.chromosome.4.fa Dmel_chr4.fasta
 ```
+
+## GMAP: map transcripts
 
 Then, we need to build the GMAP hash index on the reference genome. This will create a subfolder containing the index for your genome within the folder from which you execute the commands:
 ```
@@ -29,7 +33,12 @@ gmap -d <gmap_index_name> -D </path/to/index/> <input_reads> -f gff3_match_cdna 
 # -f: specifies the output format, in our case gff3
 ```
 
-You shall repeat this on both the `fastq` files from PacBio Iso-Seq and the MinION consensus.
+You may repeat the (indexing and) mapping for fasta/q files of:
+- PacBio IsoSeq
+- ONT 2D
+- ONT 1D2
+
+So we can then align them all to the reference and see how they compare.
 
 # Next
 
