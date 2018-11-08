@@ -8,7 +8,7 @@
 
 # Next
 
-- [[Transcriptome "Assembly" | IntroTranscriptome]]
+- [[Genome Assessment | GenomeIntro]]
 
 
 # Back
