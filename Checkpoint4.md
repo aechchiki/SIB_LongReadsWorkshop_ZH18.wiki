@@ -17,7 +17,7 @@
 
 # Next
 
-- [[Transcriptome assessment | IntroTranscriptome ]]
+- [[Transcriptome assessment | TranscriptomeIntro ]]
 
 # Back
 
