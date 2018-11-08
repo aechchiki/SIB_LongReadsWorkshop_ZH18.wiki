@@ -1,5 +1,7 @@
 Welcome to the "wiki"-practicals of "Bioinformatics of Long Read Sequencing", ed. Zürich 2018.
 
+Link to the [etherpad](https://public.etherpad-mozilla.org/p/long-reads)
+
 # Table of content
 
 * [[ Contributors | Contributors ]]
