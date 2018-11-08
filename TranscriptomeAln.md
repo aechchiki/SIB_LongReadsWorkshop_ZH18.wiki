@@ -42,6 +42,14 @@ So we can then align them all to the reference and see how they compare.
 
 Note: ignore warnings concerning "no paths found". This was reported in an [issue](https://github.com/christopher-vollmers/Mandalorion/issues/1) and actually means that the read is of "too low quality" to be taken into account. Just let it go.
 
+## Backup
+
+In case you had any issues computing the previous steps, we provide an archive with the output of the 3 alignments:
+
+```
+wget https://drive.switch.ch/index.php/s/L9KIT9ZSImmze0b/download -O gmap_out.tar.gz
+```
+
 # Next
 
 - [[Compare to reference | TranscriptomeRefBased]]
