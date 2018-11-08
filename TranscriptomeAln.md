@@ -33,7 +33,7 @@ gmap -d <gmap_index_name> -D </path/to/index/> <input_reads> -f gff3_match_cdna 
 # -f: specifies the output format, in our case gff3
 ```
 
-You may repeat the (indexing and) mapping for fasta/q files of:
+You may repeat the mapping (no need to repeat the indexing!) for fasta/q files of:
 - PacBio IsoSeq
 - ONT 2D
 - ONT 1D2
