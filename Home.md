@@ -35,18 +35,18 @@ Link to the [etherpad](https://public.etherpad-mozilla.org/p/long-reads)
   * [[Polishing|GenomePolish]]
   * [[ Checkpoint | Checkpoint3 ]]
 
-* Long-reads transcriptome 
-  * [[ Introduction | IntroTranscriptome ]]
-  * [[PacBio: IsoSeq pipeline | TranscriptomeAsmPB]]
-  * [[ ONT: consensus reads | TranscriptomeAsmONT]]
-  * [[Checkpoint | Checkpoint4]]
-
 * Genome assembly assessment
   * [[ Introduction | GenomeIntro ]]
   * [[ Reference-based methods | GenomeRefBased ]]
   * [[ Quality metrics | GenomeMetrics ]]
   * [[ Contamination | GenomeContamination ]]
   * [[ Checkpoint | Checkpoint5 ]]
+
+* Long-reads transcriptome 
+  * [[ Introduction | IntroTranscriptome ]]
+  * [[PacBio: IsoSeq pipeline | TranscriptomeAsmPB]]
+  * [[ ONT: consensus reads | TranscriptomeAsmONT]]
+  * [[Checkpoint | Checkpoint4]]
 
 * Transcriptome assessment
   * [[Introduction|TranscriptomeIntro]]
