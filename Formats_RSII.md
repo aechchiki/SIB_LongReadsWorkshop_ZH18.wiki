@@ -59,8 +59,11 @@ To extract all the subreads:
 ```
 bash5tools.py --outFilePrefix <subreads_prefix> --outType fastq --readType subreads <input.bas.h5>
 ```
+### Not in our dataset! 
 
-To extract only the CCS reads: 
+You'll have to have run the SMRT pipeline to get at this point
+
+To extract only the CCS reads (! if any): 
 ```
 bash5tools.py --outFilePref <ccs_prefix> --outType fastq --readType ccs --minLength 100 <input.bas.h5>
 ```
