@@ -33,7 +33,7 @@ Welcome to the "wiki"-practicals of "Bioinformatics of Long Read Sequencing", ed
   * [[Polishing|GenomePolish]]
   * [[ Checkpoint | Checkpoint3 ]]
 
-* Long-reads Transcriptome 
+* Long-reads transcriptome 
   * [[ Introduction | IntroTranscriptome ]]
   * [[PacBio: IsoSeq pipeline | TranscriptomeAsmPB]]
   * [[ ONT: consensus reads | TranscriptomeAsmONT]]
