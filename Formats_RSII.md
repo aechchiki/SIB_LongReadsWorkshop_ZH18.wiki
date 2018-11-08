@@ -49,7 +49,7 @@ First, extract the data from the zipped format.
 
 We will use a tool in [pbh5tools](https://github.com/PacificBiosciences/pbh5tools) for extraction. This is a set of python scripts to extract fasta/q from h5 reads. Usage is detailed in the [documentation](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst). For extraction, we will need [`bash5tools.py`](https://github.com/PacificBiosciences/pbh5tools/blob/master/doc/index.rst#tool-bash5toolspy) utility.
 
-The software is installed in the docker image you have. 
+The software is already installed in the docker image you have. 
 
 To access usage and local documentation use flag `-h`. From manual: 
 > The bash5tools.py provides mechanisms to extract basecall information from bas.h5 files.
@@ -57,12 +57,12 @@ To access usage and local documentation use flag `-h`. From manual:
 To extract all the subreads:
 
 ```
-python bash5tools.py --outFilePrefix <subreads_prefix> --outType fastq --readType Raw <input.bas.h5>
+bash5tools.py --outFilePrefix <subreads_prefix> --outType fastq --readType subreads <input.bas.h5>
 ```
 
 To extract only the CCS reads: 
 ```
-python bash5tools.py --outFilePref <ccs_prefix> --outType fastq --readType CCS --minLength 100 <input.bas.h5>
+bash5tools.py --outFilePref <ccs_prefix> --outType fastq --readType CCS --minLength 100 <input.bas.h5>
 ```
 
 ## OPTIONAL! Extraction: bax2bam (via PacBio bioconda)
