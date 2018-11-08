@@ -1,8 +1,6 @@
 # Polishing
 *Section: Genome Assembly [4/5].*
 
-Thought you were done once you had your genome in fasta format? Nope! 
-
 ## Why need polishing?
 
 We still have a rather high error rate (of > 10% with Miniasm) which we need to correct for (this rate is much lower with Canu <1% - but it still benefits from polishing). In the real world, polishing (= consensus) might be the (only?) solution for enormous plant genomes, or project where a huge amount of genomes are sequenced. 
