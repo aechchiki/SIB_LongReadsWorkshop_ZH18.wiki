@@ -17,7 +17,7 @@
 
 # Next
 
-- [[Check your Genome Assembly! | GenomeIntro ]]
+- [[Transcriptome assessment | IntroTranscriptome ]]
 
 # Back
 
