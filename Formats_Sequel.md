@@ -21,7 +21,7 @@ Some programs though need the input in fasta/q format instead of bam. As future 
 
 You can also convert your "old" basecalled RSII files into Sequel-like bam (for pipeline compatibility), by converting the basecalled bax.h5 (`bax2bam`)[https://github.com/PacificBiosciences/PacBioFileFormats/wiki/BAM-recipes] then align it (`pbalign`). Both these utilities are also available through Bioconda! ;) check them out .
 
-## OPTIONAL: BAM conversion
+## BAM conversion
 
 ### Data
 
