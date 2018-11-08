@@ -19,7 +19,7 @@ wget https://drive.switch.ch/index.php/s/aNgUMK2k74XeFHs/download -O poretools_o
 # simplification: convert to fasta
 cat <file.fastq> | awk '{if(NR%4==1) {printf(">%s\n",substr($0,2));} else if(NR%4==2) print;}' > <file.fasta>
 # select fasta (id/reads) by pattern
-cat <file.fasta> | awk '/_Basecall_2D_000_2d/{nr[NR]; nr[NR+1]}; NR in nr' > <only_2D.fasta>
+cat <file.fasta> | awk '/_Basecall_2D_2d/{nr[NR]; nr[NR+1]}; NR in nr' > <only_2D.fasta>
 ```
 
 For the new 1D2 technology, you have already your file ready. Remember! you had 1 file "_ncorr" and another one. The latter already contains the consensus!
