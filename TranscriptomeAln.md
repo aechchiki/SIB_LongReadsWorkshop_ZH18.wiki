@@ -94,24 +94,35 @@ And generate an index on the sorted bam file:
 samtools index <file.sorted.bam>
 ```
 
-### Backup 
-
-If you need to save some time or just need a backup, here are an archive containing the bam and indexes to be imported in IGV:
-
-```
-wget https://drive.switch.ch/index.php/s/4fOFYJg7VggeqmD/download -O bam.tar.gz 
-```
-
 ## IGV for visualization
 
-You can also visualize your *aligned* data with [IGV](http://software.broadinstitute.org/software/igv/). This is especially meaningful if you have high-coverage of a gene/fragment on interest and you want to explore. 
+Reminder: only the samples of IsoSeq and ont2D come from the same species (D. melanogaster).
+
+### Backup!
+
+We prepared here a file with the necessary files to be imported in IGV, in case anything went wrong here above:
+
+```
+wget https://drive.switch.ch/index.php/s/drVrFzg2m3UVYoS/download -O igv.dmel.tar.gz
+```
+
+You can visualize your *aligned* data with [IGV](http://software.broadinstitute.org/software/igv/). This is especially meaningful if you have high-coverage of a gene/fragment on interest and you want to explore. 
 
 You'll have to:
 - [download](http://software.broadinstitute.org/software/igv/download) the executable suitable for your machine
-- import an indexed and sorted alignment file (you got backup!) 
-- the corresponding gene of interest (known fasta, index and annotation)
+- import an sorted alignment file with index in the same folder (you got backup!) 
+- the corresponding genome of interest (fasta, index & annotation)
 
-How do they look like?
+Note: to index the reference, you can use samtools too!
+
+```
+samtools faidx <ref.fasta>
+```
+
+How does it look like? Browse a bit. 
+
+![viz_dmel](https://github.com/aechchiki/SIB_LongReadsWorkshop_ZH18/blob/master/images/igv_dmel.png)
+
 
 # Next
 
