@@ -30,12 +30,6 @@ Here's an overview of it:
 
 ## What is the output of the Iso-Seq pipeline?
 
-So, let's take a look of how a set of high-quality isoforms from PacBio looks like. We generated for you a subset of the file we got from the Iso-Seq:
-
-```
-wget https://drive.switch.ch/index.php/s/fhH7oLIQ95EGuPt/download -O pacbioIS_subset.tar.gz
-```
-
 And here's an overview of the structure you get from a real run:
 
 ```
@@ -59,11 +53,17 @@ aechchik@frt:/scratch/beegfs/monthly/aechchik/isoforms/cDNA_1-2k_Isoseq$ find . 
 ./reads_of_insert.fastq
 ```
 
-Can you tell from which IsoSeq stage did those files come from?
+Can you tell from which IsoSeq stage did those files come from? (the picture above is here to help)
+
+So, let's take a look of how a set of high-quality isoforms from PacBio looks like. We generated for you a subset of the file we got from Iso-Seq data (corresponding to the `polished_high_qv_consensus_isoforms.fastq`):
+
+```
+wget https://drive.switch.ch/index.php/s/fhH7oLIQ95EGuPt/download -O pacbioIS_subset.tar.gz
+```
 
 ## Well, yes. Actually that's it!
 
-At this stage, we can't do better than consider as "transcriptome" the content of the `./Cluster/polished_high_qv_consensus_isoforms.fastq` file. Many methods are being developed alongside this main PacBio product, but they are mostly niche-specific (metagenomics, ). 
+At this stage, we can't do better than consider as "transcriptome" the content of the `./Cluster/polished_high_qv_consensus_isoforms.fastq` file (the one you just downloaded). Many methods are being developed alongside this main PacBio product, but they are mostly niche-specific (metagenomics, single-gene transcripts...). 
 
 This is still the best (and unique) way to get the best transcriptome-wide long-read dataset so far!
 
