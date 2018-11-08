@@ -43,23 +43,46 @@ With this backup, you can generate the alignment yourself (reminder: minimap2!)
 minimap2 -ax map-pb <contigs.fa> <reads.fastq.gz> > <mapped_reads.sam>
 ```
 
-### Install Racon
+### Bioconda recipe: racon
 
-Get Racon & install from [Github](https://github.com/isovic/racon):
 
-```
-git clone --recursive https://github.com/isovic/racon.git racon
-cd racon
-mkdir build
-cd build
-cmake -DCMAKE_BUILD_TYPE=Release ..
-make
-```
+The alternative will be to install Racon from bioconda, as did before for some PacBio tools.
+
+(if didn't do it before) You need to: 
+
+- install `conda` [(3.7)](https://conda.io/miniconda.html):
+  - get the installer:
+  - `wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh`
+
+- follow [instructions](https://conda.io/docs/user-guide/install/linux.html):
+  - launch it! `bash Miniconda3-latest-Linux-x86_64.sh -f`
+  - press "enter" until end of License terms
+  - enter "yes" (to accept the License terms)
+  - enter  a non-existing location for installation (you can keep the suggested one - for example: `/home/training/miniconda3/`)
+  - enter "yes" (to prepend the install location to PATH in the .bashrc)
+  - open a new terminal -> tadah! 
+  - check with: `which conda` 
+    - this should point to your installation location (following the example: `/home/training/miniconda3/bin`)
+    - if not, prepend the location to *EVERY* conda command here below! (e.g. `conda` -> `/home/training/miniconda3/bin/conda`)
+
+- setup the necessary [channels](https://bioconda.github.io/#set-up-channels):
+  - `conda config --add channels defaults`
+  - `conda config --add channels bioconda`
+  - `conda config --add channels conda-forge`
+
+! NEW STUFF
+
+- install your [racon](https://bioconda.github.io/recipes/racon/README.html): 
+  - `conda install racon`
+    - enter "yes" (when asked to proceed to installation)
+  - check with: `which racon` 
+    - this should point to your installation location (following the example: `/home/training/miniconda3/bin`)
+    - if not, prepend the location to *EVERY* conda command here below! (e.g. `racon` -> `/home/training/miniconda3/bin/racon`)
 
 Test your installation with: 
 
 ```
-racon -h
+racon -h      # or: /home/training/miniconda3/bin/racon -h
 ```
 
 ### Polish
