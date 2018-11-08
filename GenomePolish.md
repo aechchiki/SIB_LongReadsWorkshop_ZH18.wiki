@@ -105,7 +105,7 @@ wget https://drive.switch.ch/index.php/s/uo0c5HQLaMtV32W/download -O racon.fasta
 
 ## But where is my assembly graph?
 
-Racon does *not* provide (yet) a gfa output, that you could visualize with bandage (and visually compare to the draft assembly). However, we can do that with a little awk magic and the seqtk toolkit).  
+Racon does *not* provide (yet) a gfa output, that you could visualize with bandage (and visually compare to the draft assembly). However, we can do that with a little awk magic (and the seqtk toolkit).  
 
 ```
 # get & compile seqtk
