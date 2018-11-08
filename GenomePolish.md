@@ -19,34 +19,13 @@ If ever you'll need to proceed to polishing yourself, we suggest you to take a l
 
 You can try it out with our "subset" data, but for us it will not make a huge difference.
 
-## OPTIONAL Consensus: Racon
+## Consensus: Racon
 
 [Racon](https://github.com/isovic/racon) is a fast, standalone module (and platform-agnostic!) for computing consensus step of genome assembly for assemblers that don't do that (e.g. Miniasm!). Assuming no compilation issues (pretty optimistic huh!), getting a polished sequence with Racon is pretty straightforward. 
 
-### Reminder: data
-
-You'll need three files to run Racon:
-1) the reads 
-2) the assembly (generated with whatever software, e.g. Miniasm or Canu)
-3) the mapped reads to the assembly (e.g. generated with Minimap2)
-
-```
-# miniasm assembly backup
-wget https://drive.switch.ch/index.php/s/TiTZjzUgMZzRNYo/download -O miniasm.tar.gz
-# dna reads
-wget https://drive.switch.ch/index.php/s/3yei57kRvBzOOPK/download -O dmel_ch4_reads.fastq.gz
-```
-
-With this backup, you can generate the alignment yourself (reminder: minimap2!)
-
-```
-minimap2 -ax map-pb <contigs.fa> <reads.fastq.gz> > <mapped_reads.sam>
-```
-
 ### Bioconda recipe: racon
 
-
-The alternative will be to install Racon from bioconda, as did before for some PacBio tools.
+You can install Racon from Github or bioconda, as did before for some PacBio tools.
 
 (if didn't do it before) You need to: 
 
@@ -85,6 +64,28 @@ Test your installation with:
 racon -h      # or: /home/training/miniconda3/bin/racon -h
 ```
 
+## Data
+
+You'll need three files to run Racon:
+1) the reads 
+2) the assembly (e.g. generated with whatever software, e.g. Miniasm or Canu)
+3) the aligned reads to the assembly (e.g. generated with Minimap2)
+
+Here are the backups files if anything went wrong:
+
+```
+# miniasm assembly backup
+wget https://drive.switch.ch/index.php/s/TiTZjzUgMZzRNYo/download -O miniasm.tar.gz
+# dna reads
+wget https://drive.switch.ch/index.php/s/3yei57kRvBzOOPK/download -O dmel_ch4_reads.fastq.gz
+```
+
+With this backup, you can generate the alignment yourself:
+
+```
+minimap2 -ax map-pb <contigs.fa> <reads.fastq.gz> > <mapped_reads.sam>
+```
+
 ### Polish
 
 Assuming everything went smoothly:
@@ -105,8 +106,6 @@ wget https://drive.switch.ch/index.php/s/uo0c5HQLaMtV32W/download -O racon.fasta
 ```
 
 ## But where is my assembly graph?
-
-How does the polished version compare to the original assembly?
 
 Racon does *not* provide (yet) a gfa output, that you could visualize with bandage (and visually compare to the draft assembly). However, we can do that with a little awk magic and the seqtk toolkit).  
 
@@ -150,7 +149,6 @@ For Miniasm:
 Racon post-Miniasm:
 
 ![Visualization example](https://github.com/aechchiki/SIB_LongReadsWorkshop_ZH18/blob/master/images/racongfa2.png)
-
 
 
 # Next
