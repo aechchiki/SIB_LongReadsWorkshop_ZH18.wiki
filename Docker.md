@@ -5,6 +5,17 @@
 
 In order to avoid OS-specific issues concerning computation or software installation, we prepared a Docker image (a container) including all the software you will need in this tutorial. 
 
+## Access from the web browser
+
+We set you up a list of [login](http://training.bioinformatics.unibe.ch/longreads/cloud_lr2018.html). 
+Just select the ssh/apache links corresponding to your name, and you'll be ready to go! 
+
+Use:
+- the ssh session (ending in :90xx/) for computation
+- the apache session (ending in :80xx/)to browse/export data
+
+## You can also access this image from local 
+
 *Note*: downloading this image will take about 3Gb space on your machine.
 
 You need to download, install and access such Docker image, through simple steps: 
@@ -33,6 +44,7 @@ You need to download, install and access such Docker image, through simple steps
     - connect to `localhost:8000` 
 
 Note: you have sudo privileges on this machine!
+
 
 ## Learn more about Docker
 
