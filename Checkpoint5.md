@@ -7,7 +7,7 @@
 
 # Next
 
-- [[Transcriptome assembly assessment | TranscriptomeIntro]]
+- [[Long reads transcriptome | IntroTranscriptome]]
 
 
 # Back
