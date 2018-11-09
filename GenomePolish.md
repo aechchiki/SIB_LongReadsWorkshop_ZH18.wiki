@@ -151,6 +151,11 @@ Racon post-Miniasm:
 ![Visualization example](https://github.com/aechchiki/SIB_LongReadsWorkshop_ZH18/blob/master/images/racongfa2.png)
 
 
+## For bacterial genomes, FYI
+
+[Unicycler](https://github.com/rrwick/Unicycler) is a nice pipeline combining the steps from assembly generation to polishing.
+
+
 # Next
 
 - [[Chechpoint 3: Genome Assembly | Checkpoint3]]
