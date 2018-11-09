@@ -5,7 +5,7 @@
 
 * How many transcripts are in this dataset?
 * How long is the shortest isoform? And the longest?
-* Can you find the ICE cluster ID? [Hint](https://github.com/PacificBiosciences/cDNA_primer/wiki/RS_IsoSeq-(v2.3)-Tutorial-%232.-Isoform-level-clustering-(ICE-and-Quiver))
+* Can you find the ICE cluster ID? 
 * Why do we need to do size fractionation to get the best of transcriptome assembled by PacBio?
 * Why we say that the Iso Seq pipeline is not a real assembly?
 
