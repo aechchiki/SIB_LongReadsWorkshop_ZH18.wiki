@@ -41,6 +41,10 @@ The important genomic features that will will affect the choice are genome size,
 It is important to mention that for different genomes you might need to consider replacing one of the Overlap-Layout-Consensus steps by an alternative approach that suits to your genome.
 
 
+## Other options: Hybrid assembly
+
+For your information, you can also improve the quality of your assembly by adding Illumina data. This can be done with [Pilon](https://github.com/broadinstitute/pilon/). Here is an example of [integrated pipeline](https://github.com/nanoporetech/ont-assembly-polish).
+
 # Next
 
 - [[Genome Assembly | GenomeAsm]]
