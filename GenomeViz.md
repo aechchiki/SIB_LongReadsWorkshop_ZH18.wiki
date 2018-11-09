@@ -5,7 +5,7 @@ This section could already be part of the "Genome assessment" :)
 
 ## Bandage
 
-Both Canu and Miniasm generate genome assembly graphs in `.gfa` format which you can visualize e.g. with [Bandage](https://github.com/rrwick/Bandage/wiki). 
+Both Canu and Miniasm generate genome assembly graphs in `.gfa` format which you can visualize e.g. with [Bandage](https://github.com/rrwick/Bandage/wiki). In the [paper](https://www.biorxiv.org/content/biorxiv/suppl/2015/04/21/018333.DC1/018333-1.pdf) there are nice examples. 
 
 You'll need to install that on your machine. You can find .zip containers of binaries for Mac, Linux and Windows in the software folder in your working directory or from the [official download page](http://rrwick.github.io/Bandage/). You can try to download these locally on your computer and execute them.
 
