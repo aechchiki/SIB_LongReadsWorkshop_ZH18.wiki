@@ -3,7 +3,7 @@
 
 ## Why need polishing?
 
-We still have a rather high error rate (of > 10% with Miniasm) which we need to correct for (this rate is much lower with Canu <1% - but it still benefits from polishing). In the real world, polishing (= consensus) might be the (only?) solution for enormous plant genomes, or project where a huge amount of genomes are sequenced. 
+In a real application (eukaryotic genome), we still had a rather high error rate (of > 10% with Miniasm) which we needed to correct for (this rate was much lower with Canu <1% - but it still benefits from polishing). In the real world, polishing (= consensus) might be the (only?) solution for enormous plant genomes, or project where a huge amount of genomes are sequenced. 
 
 The actual sequence of genome assembly is not perfect, the calculation of consensus is limited by the quality scores of each base, however the signal is more complex than that. Both PacBio and MinION have tools that exploit detailed information stored in raw sequencing data. 
 
