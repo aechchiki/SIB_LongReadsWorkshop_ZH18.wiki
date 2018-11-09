@@ -27,6 +27,18 @@ However, at the same time it means that identification of all of them in a singl
 Note that genes are supposed to be in a single copy.
 Therefore extensive amount of genes identified as duplicated might be a good indication of partial of complete separation of haplotypes in the assembly.
 
+Here an example of BUSCO output: 
+```
+ INFO    Results:
+ INFO    C:17.9%[S:17.8%,D:0.1%],F:0.1%,M:82.0%,n:1440
+ INFO    258 Complete BUSCOs (C)
+ INFO    257 Complete and single-copy BUSCOs (S)
+ INFO    1 Complete and duplicated BUSCOs (D)
+ INFO    1 Fragmented BUSCOs (F)
+ INFO    1181 Missing BUSCOs (M)
+ INFO    1440 Total BUSCO groups searched
+```
+
 
 # Next
 
